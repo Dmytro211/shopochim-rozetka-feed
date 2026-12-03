@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 11:02">
+<yml_catalog date="2026-12-03 14:29">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -525,7 +525,7 @@
         <picture>https://images.prom.ua/7751027748_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1185</article>
-        <stock_quantity>11</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1185 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1185 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1185) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -1904,12 +1904,17 @@
 <p><strong>Рахунок-фактура або квитанція</strong></p>
 </li>
 </ul>]]></description_ua>
-        <param name="Бренд">Kraft&amp;Dele</param>
-        <param name="Модель">KD11710</param>
-        <param name="Тип палива">Дизель</param>
-        <param name="Теплова потужність">30 кВт</param>
-        <param name="Термостат">Так</param>
-        <param name="Напруга живлення">230 В</param>
+        <param name="Тип товару">Теплова гармата</param>
+        <param name="Тип живлення">Мережа</param>
+        <param name="Живлення">230 В / 50 Гц</param>
+        <param name="Потужність, Вт">30000</param>
+        <param name="Об’єм / ємність (л)">19.0</param>
+        <param name="Тип обігрівача">Дизельний</param>
+        <param name="Продуктивність">595 м. куб./год</param>
+        <param name="Наявність терморегулятора">Так</param>
+        <param name="Розміри">890х400х470 мм</param>
+        <param name="Вага">22 кг</param>
+        <param name="Комплектація">Дизельний обігрівач Kraft&amp;Dele KD11710 (30 кВт) Рама з колесами Інструкція з експлуатації (польською мовою) Оригінальна упаковка Рахунок-фактура або квитанція</param>
       </offer>
       <offer id="3251366596" available="false">
         <price>4165</price>
@@ -2799,12 +2804,16 @@
 <li>оригінальна упаковка.</li>
 </ul>
 <p><strong>KRAFT&DELE KD11712</strong> &mdash; потужний мобільний дизельний обігрівач із термостатом для швидкого нагрівання великих добре вентильованих робочих просторів.</p>]]></description_ua>
-        <param name="Бренд">Kraft&amp;Dele</param>
-        <param name="Модель">KD11712</param>
-        <param name="Тип палива">Дизель</param>
-        <param name="Теплова потужність">60 кВт</param>
-        <param name="Термостат">Так</param>
-        <param name="Напруга живлення">230 В</param>
+        <param name="Тип товару">Обігрівач</param>
+        <param name="Потужність, Вт">60</param>
+        <param name="Тип обігрівача">Дизельний</param>
+        <param name="Наявність таймера">Так</param>
+        <param name="Наявність терморегулятора">Так</param>
+        <param name="Тип встановлення">Підлоговий</param>
+        <param name="Розміри">1045 x 465 x 570 мм</param>
+        <param name="Вага">27кг</param>
+        <param name="Комплектація">РК-обігрівач KD11712 потужністю 60 кВт Оригінальна упаковка Інструкція польською мовою</param>
+        <param name="Тип">дизельний обігрівач</param>
       </offer>
       <offer id="3194636507" available="true">
         <price>4940</price>
