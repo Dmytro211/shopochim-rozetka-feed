@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 10:36">
+<yml_catalog date="2026-12-03 11:02">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -525,7 +525,7 @@
         <picture>https://images.prom.ua/7751027748_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1185</article>
-        <stock_quantity>13</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1185 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1185 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1185) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
