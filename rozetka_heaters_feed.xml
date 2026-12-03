@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 09:49">
+<yml_catalog date="2026-12-03 10:03">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -21,15 +21,15 @@
         <price>4147</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7796075983mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796076033mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075987mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075978mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075992mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075981mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075984mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075985mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7796075986mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075983_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796076033_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075987_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075978_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075992_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075981_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075984_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075985_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7796075986_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Velaro</vendor>
         <article>VL-401</article>
         <stock_quantity>0</stock_quantity>
@@ -94,10 +94,10 @@
         <price>1105</price>
         <currencyId>UAH</currencyId>
         <categoryId>4634449</categoryId>
-        <picture>https://images.prom.ua/7693364573konvektor-elektricheskij-vivax.jpg</picture>
-        <picture>https://images.prom.ua/7692382710konvektor-elektricheskij-vivax.jpg</picture>
-        <picture>https://images.prom.ua/7692382711konvektor-elektricheskij-vivax.jpg</picture>
-        <picture>https://images.prom.ua/7692382712konvektor-elektricheskij-vivax.jpg</picture>
+        <picture>https://images.prom.ua/7693364573_konvektor-elektricheskij-vivax.jpg</picture>
+        <picture>https://images.prom.ua/7692382710_konvektor-elektricheskij-vivax.jpg</picture>
+        <picture>https://images.prom.ua/7692382711_konvektor-elektricheskij-vivax.jpg</picture>
+        <picture>https://images.prom.ua/7692382712_konvektor-elektricheskij-vivax.jpg</picture>
         <vendor>Vivax</vendor>
         <article>CH-2009FW</article>
         <stock_quantity>0</stock_quantity>
@@ -126,16 +126,16 @@
         <price>5525</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7660312869ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7735540771ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7660312848ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846444ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846446ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846440ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846441ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846443ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846445ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846447ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7660312869_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7735540771_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7660312848_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846444_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846446_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846440_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846441_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846443_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846445_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846447_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Black</vendor>
         <article>55064</article>
         <stock_quantity>24</stock_quantity>
@@ -170,15 +170,15 @@
         <price>13377</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7754305545ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305573ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305541ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305548ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305551ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305552ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305554ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305556ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754305561ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305545_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305573_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305541_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305548_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305551_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305552_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305554_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305556_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754305561_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1534</article>
         <stock_quantity>0</stock_quantity>
@@ -228,16 +228,16 @@
         <price>18590</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751162505ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162489ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162474ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162497ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162459ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162491ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162485ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162492ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162493ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162494ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162505_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162489_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162474_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162497_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162459_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162491_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162485_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162492_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162493_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162494_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1544</article>
         <stock_quantity>4</stock_quantity>
@@ -286,16 +286,16 @@
         <price>17745</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7756497698ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497650ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497649ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497664ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497651ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497646ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497647ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497666ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497668ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7756497671ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497698_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497650_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497649_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497664_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497651_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497646_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497647_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497666_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497668_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7756497671_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1543</article>
         <stock_quantity>5</stock_quantity>
@@ -345,15 +345,15 @@
         <price>5140</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7780348062gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780348046gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780348045gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780348042gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780347834gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780347947gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780347986gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780348025gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
-        <picture>https://images.prom.ua/7780348043gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780348062_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780348046_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780348045_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780348042_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780347834_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780347947_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780347986_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780348025_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
+        <picture>https://images.prom.ua/7780348043_gazovo-elektricheskij-obogrevatel-2v1.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD6531</article>
         <stock_quantity>0</stock_quantity>
@@ -455,16 +455,16 @@
         <price>12064</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7756438971terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438941terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438940terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438944terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438943terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438947terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438938terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438951terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438952terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756438956terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438971_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438941_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438940_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438944_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438943_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438947_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438938_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438951_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438952_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756438956_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1540</article>
         <stock_quantity>0</stock_quantity>
@@ -514,15 +514,15 @@
         <price>8970</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751045392terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027715terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027716terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027720terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027727terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027730terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027733terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027736terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027748terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751045392_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027715_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027716_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027720_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027727_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027730_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027733_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027736_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751027748_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1185</article>
         <stock_quantity>13</stock_quantity>
@@ -570,15 +570,15 @@
         <price>5096</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7796171704mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171703mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171708mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171726mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171686mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171698mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171700mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171705mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171706mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171704_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171703_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171708_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171726_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171686_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171698_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171700_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171705_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7796171706_mobilnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1558</article>
         <stock_quantity>15</stock_quantity>
@@ -646,14 +646,14 @@
         <price>2145</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7735584862gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123298gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123134gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123129gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123126gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123131gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123133gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123141gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7735584862_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123298_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123134_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123129_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123126_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123131_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123133_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123141_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
         <vendor>Ravanson</vendor>
         <article>BRI-85N</article>
         <stock_quantity>50</stock_quantity>
@@ -719,16 +719,16 @@
         <price>10075</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7756370481terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450666terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450670terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450672terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450668terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450667terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450669terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450673terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450674terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450679terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756370481_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450666_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450670_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450672_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450668_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450667_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450669_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450673_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450674_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450679_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1537</article>
         <stock_quantity>7</stock_quantity>
@@ -778,16 +778,16 @@
         <price>13325</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7750978022terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978009terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978013terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978011terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978012terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978010terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978014terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978015terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978016terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7750978017terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978022_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978009_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978013_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978011_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978012_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978010_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978014_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978015_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978016_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7750978017_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1536</article>
         <stock_quantity>0</stock_quantity>
@@ -837,16 +837,16 @@
         <price>4589</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7753494050portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494019portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494013portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494025portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494033portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494041portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494035portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494027portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494029portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7753494030portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494050_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494019_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494013_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494025_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494033_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494041_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494035_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494027_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494029_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7753494030_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
         <vendor>Velaro</vendor>
         <article>VL-402</article>
         <stock_quantity>0</stock_quantity>
@@ -905,16 +905,16 @@
         <price>4680</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7735521469ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846474ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846449ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846440ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846446ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846444ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846441ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846443ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846445ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846447ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7735521469_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846474_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846449_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846440_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846446_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846444_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846441_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846443_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846445_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7659846447_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Black</vendor>
         <article>55063</article>
         <stock_quantity>47</stock_quantity>
@@ -949,16 +949,16 @@
         <price>14755</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751245326terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210644terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210637terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210640terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210651terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210656terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210668terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210671terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210648terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210666terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751245326_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210644_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210637_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210640_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210651_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210656_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210668_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210671_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210648_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751210666_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1541</article>
         <stock_quantity>8</stock_quantity>
@@ -1007,12 +1007,12 @@
         <price>1349</price>
         <currencyId>UAH</currencyId>
         <categoryId>4634449</categoryId>
-        <picture>https://images.prom.ua/7693430044obogrevatel-elektricheskij-belyj.jpg</picture>
-        <picture>https://images.prom.ua/7692309868obogrevatel-elektricheskij-belyj.jpg</picture>
-        <picture>https://images.prom.ua/7692309869obogrevatel-elektricheskij-belyj.jpg</picture>
-        <picture>https://images.prom.ua/7692309874obogrevatel-elektricheskij-belyj.jpg</picture>
-        <picture>https://images.prom.ua/7692309876obogrevatel-elektricheskij-belyj.jpg</picture>
-        <picture>https://images.prom.ua/7692309879obogrevatel-elektricheskij-belyj.jpg</picture>
+        <picture>https://images.prom.ua/7693430044_obogrevatel-elektricheskij-belyj.jpg</picture>
+        <picture>https://images.prom.ua/7692309868_obogrevatel-elektricheskij-belyj.jpg</picture>
+        <picture>https://images.prom.ua/7692309869_obogrevatel-elektricheskij-belyj.jpg</picture>
+        <picture>https://images.prom.ua/7692309874_obogrevatel-elektricheskij-belyj.jpg</picture>
+        <picture>https://images.prom.ua/7692309876_obogrevatel-elektricheskij-belyj.jpg</picture>
+        <picture>https://images.prom.ua/7692309879_obogrevatel-elektricheskij-belyj.jpg</picture>
         <vendor>Elit</vendor>
         <article>CON 21</article>
         <stock_quantity>0</stock_quantity>
@@ -1043,16 +1043,16 @@
         <price>11687</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751137301terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137288terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137285terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137281terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137284terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137277terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137279terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137283terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137286terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751137289terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137301_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137288_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137285_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137281_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137284_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137277_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137279_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137283_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137286_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751137289_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1184</article>
         <stock_quantity>0</stock_quantity>
@@ -1091,16 +1091,16 @@
         <price>4462</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7863647316gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075499gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075504gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075505gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075506gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075508gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075509gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075511gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075513gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835075515gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7863647316_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075499_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075504_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075505_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075506_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075508_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075509_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075511_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075513_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835075515_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11734</article>
         <stock_quantity>0</stock_quantity>
@@ -1211,16 +1211,16 @@
         <price>18460</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7756671635terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671579terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671581terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671589terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671592terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671593terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671584terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671601terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671602terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7756671606terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671635_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671579_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671581_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671589_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671592_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671593_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671584_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671601_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671602_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7756671606_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1542</article>
         <stock_quantity>0</stock_quantity>
@@ -1276,16 +1276,16 @@
         <price>2278</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7867160265gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061422gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061423gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061424gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061425gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061427gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061428gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061430gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061432gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061434gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7867160265_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061422_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061423_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061424_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061425_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061427_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061428_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061430_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061432_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061434_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11311</article>
         <stock_quantity>28</stock_quantity>
@@ -1397,15 +1397,15 @@
         <price>2496</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7794805759gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805741gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805739gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805723gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805726gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805738gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805750gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805756gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794805758gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805759_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805741_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805739_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805723_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805726_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805738_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805750_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805756_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794805758_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11310</article>
         <stock_quantity>0</stock_quantity>
@@ -1517,16 +1517,16 @@
         <price>13455</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7754369400ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369361ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369357ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369360ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369363ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369373ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369378ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369379ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369383ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7754369388ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369400_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369361_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369357_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369360_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369363_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369373_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369378_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369379_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369383_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7754369388_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1535</article>
         <stock_quantity>0</stock_quantity>
@@ -1576,16 +1576,16 @@
         <price>14820</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7867164786dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053604dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053605dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053607dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053609dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053610dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053611dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053612dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053613dizelnij-obigrivach-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835053615dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7867164786_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053604_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053605_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053607_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053609_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053610_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053611_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053612_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053613_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835053615_dizelnij-obigrivach-kraft-and-dele.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11711</article>
         <stock_quantity>0</stock_quantity>
@@ -1643,9 +1643,9 @@
         <price>3198</price>
         <currencyId>UAH</currencyId>
         <categoryId>80247</categoryId>
-        <picture>https://images.prom.ua/7692330354infrakrasnyj-obogrevatel-bass.jpg</picture>
-        <picture>https://images.prom.ua/7692330332infrakrasnyj-obogrevatel-bass.jpg</picture>
-        <picture>https://images.prom.ua/7692330331infrakrasnyj-obogrevatel-bass.jpg</picture>
+        <picture>https://images.prom.ua/7692330354_infrakrasnyj-obogrevatel-bass.jpg</picture>
+        <picture>https://images.prom.ua/7692330332_infrakrasnyj-obogrevatel-bass.jpg</picture>
+        <picture>https://images.prom.ua/7692330331_infrakrasnyj-obogrevatel-bass.jpg</picture>
         <vendor>Bass Polska</vendor>
         <article>BH 41555</article>
         <stock_quantity>0</stock_quantity>
@@ -1679,25 +1679,125 @@
         <price>14173</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7863641320dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081416dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081418dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081422dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081428dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081435dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081436dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081442dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081444dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7835081445dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7863641320_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081416_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081418_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081422_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081428_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081435_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081436_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081442_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081444_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7835081445_dizelnaya-teplovaya-pushka.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11710</article>
         <stock_quantity>0</stock_quantity>
         <name>Дизельная тепловая пушка Kraft&amp;Dele KD11710 30 кВт с термостатом</name>
         <name_ua>Дизельна теплова гармата Kraft&amp;Dele KD11710 30 кВт з термостатом</name_ua>
-        <description><![CDATA[<div style="">
-🌟 Преимущества покупки в нашем магазине:
-<ul style="padding-left:20px;font-size:13px">
+        <description><![CDATA[<h3>&nbsp;</h3>
+<p>Дизельний обігрівач <strong>Kraft&Dele KD11710</strong> &mdash; це потужний і надійний пристрій для швидкого обігріву великих приміщень, таких як склади, будівельні майданчики, виробничі зали, гаражі, фермерські господарства тощо.</p>
+<p>Обігрівач оснащений <strong>вбудованим термостатом</strong> та <strong>цифровим дисплеєм</strong>, що дозволяє точно контролювати температуру та підтримувати комфортні умови без постійного втручання користувача. Прилад <strong>працює автоматично</strong>, вмикаючись і вимикаючись відповідно до заданої температури.</p>
+<p>Міцна <strong>сталева конструкція</strong>, <strong>ефективна камера згоряння</strong> та <strong>економна витрата палива</strong> забезпечують високу продуктивність і тривалий термін служби. Завдяки <strong>зручній металевій рамі з колесами</strong>, обігрівач легко транспортується навіть у заповненому стані.</p>
+<hr/>
+<h3><strong>Переваги:</strong></h3>
+<ul>
+<li>
+<p>Потужність <strong>30 кВт</strong> &ndash; ефективне обігрівання великих площ</p>
+</li>
+<li>
+<p><strong>Регулювання температури</strong> за допомогою термостата</p>
+</li>
+<li>
+<p><strong>Цифровий дисплей</strong> для зручного контролю параметрів</p>
+</li>
+<li>
+<p><strong>Металева рама з колесами</strong> для зручного транспортування</p>
+</li>
+<li>
+<p><strong>Висока ефективність і економія палива</strong></p>
+</li>
+<li>
+<p><strong>Безпечна робота</strong> за умови належної вентиляції</p>
+</li>
+</ul>
+<hr/>
+<h3><strong>Технічні характеристики:</strong></h3>
+<table>
 
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+
+
+<tr>
+<td>Модель</td>
+<td>KD11710</td>
+</tr>
+<tr>
+<td>Потужність</td>
+<td>30 кВт</td>
+</tr>
+<tr>
+<td>Паливний бак</td>
+<td>19 л</td>
+</tr>
+<tr>
+<td>Живлення</td>
+<td>230 В / 50 Гц</td>
+</tr>
+<tr>
+<td>Потік гарячого повітря</td>
+<td>595 м&sup3;/год</td>
+</tr>
+<tr>
+<td>Розміри</td>
+<td>890 &times; 400 &times; 470 мм</td>
+</tr>
+<tr>
+<td>Вага</td>
+<td>22 кг</td>
+</tr>
+<tr>
+<td>Тип палива</td>
+<td>дизельне паливо</td>
+</tr>
+<tr>
+<td>Контроль температури</td>
+<td>термостатичний</td>
+</tr>
+<tr>
+<td>Дисплей</td>
+<td>цифровий</td>
+</tr>
+<tr>
+<td>Корпус</td>
+<td>металева конструкція</td>
+</tr>
+<tr>
+<td>Країна бренду</td>
+<td>Польща</td>
+</tr>
+
+</table>
+<hr/>
+<h3><strong>Комплектація:</strong></h3>
+<ul>
+<li>
+<p>Дизельний обігрівач <strong>Kraft&Dele KD11710 (30 кВт)</strong></p>
+</li>
+<li>
+<p><strong>Рама з колесами</strong></p>
+</li>
+<li>
+<p><strong>Інструкція з експлуатації (польською мовою)</strong></p>
+</li>
+<li>
+<p><strong>Оригінальна упаковка</strong></p>
+</li>
+<li>
+<p><strong>Рахунок-фактура або квитанція</strong></p>
+</li>
 </ul>]]></description>
         <description_ua><![CDATA[<h3>&nbsp;</h3>
 <p>Дизельний обігрівач <strong>Kraft&Dele KD11710</strong> &mdash; це потужний і надійний пристрій для швидкого обігріву великих приміщень, таких як склади, будівельні майданчики, виробничі зали, гаражі, фермерські господарства тощо.</p>
@@ -1804,21 +1904,27 @@
 <p><strong>Рахунок-фактура або квитанція</strong></p>
 </li>
 </ul>]]></description_ua>
+        <param name="Бренд">Kraft&amp;Dele</param>
+        <param name="Модель">KD11710</param>
+        <param name="Тип палива">Дизель</param>
+        <param name="Теплова потужність">30 кВт</param>
+        <param name="Термостат">Так</param>
+        <param name="Напруга живлення">230 В</param>
       </offer>
       <offer id="3251366596" available="false">
         <price>4165</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7835082358gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082360gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082361gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082362gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082364gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082365gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082366gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082367gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082368gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
-        <picture>https://images.prom.ua/7835082370gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082358_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082360_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082361_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082362_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082364_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082365_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082366_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082367_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082368_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
+        <picture>https://images.prom.ua/7835082370_gazovyj-obogrevatel-kraft-and-dele.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11704</article>
         <stock_quantity>0</stock_quantity>
@@ -1944,15 +2050,15 @@
         <price>7267</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7710567033dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469753dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469758dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469757dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469756dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469754dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469755dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469751dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707469759dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7710567033_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469753_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469758_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469757_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469756_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469754_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469755_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469751_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707469759_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
         <vendor>DIZON</vendor>
         <article>G1428</article>
         <stock_quantity>50</stock_quantity>
@@ -2009,13 +2115,13 @@
         <price>5398</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7794788592avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794788579avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794788569avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794788568avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794788561avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794788567avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7794788570avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788592_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788579_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788569_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788568_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788561_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788567_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7794788570_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11781</article>
         <stock_quantity>0</stock_quantity>
@@ -2174,16 +2280,16 @@
         <price>5717</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7780556476avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556156avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556172avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556155avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556115avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556154avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556168avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556191avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556193avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7780556228avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556476_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556156_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556172_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556155_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556115_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556154_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556168_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556191_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556193_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7780556228_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD5966</article>
         <stock_quantity>0</stock_quantity>
@@ -2283,14 +2389,14 @@
         <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7867396560avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581575avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581576avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581577avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581578avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581579avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581581avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835581583avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7867396560_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581575_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581576_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581577_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581578_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581579_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581581_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835581583_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
         <vendor>Black</vendor>
         <article>55061</article>
         <stock_quantity>0</stock_quantity>
@@ -2419,14 +2525,14 @@
         <price>6084</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7707480148dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459841dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459842dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459838dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459836dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459837dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459840dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459839dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707480148_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459841_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459842_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459838_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459836_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459837_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459840_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7707459839_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
         <vendor>DRIVOR</vendor>
         <article>G1427</article>
         <stock_quantity>50</stock_quantity>
@@ -2480,15 +2586,15 @@
         <price>7410</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7706277548dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112276dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112274dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112277dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112275dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112272dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112273dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112278dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112281dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706277548_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112276_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112274_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112277_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112275_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112272_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112273_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112278_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706112281_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
         <vendor>CARWIN</vendor>
         <article>G1426</article>
         <stock_quantity>50</stock_quantity>
@@ -2543,13 +2649,13 @@
         <price>17683</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7794809535dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7794809532dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7794809534dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7794809533dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7794809527dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7794809530dizelnaya-teplovaya-pushka.jpg</picture>
-        <picture>https://images.prom.ua/7794809531dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809535_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809532_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809534_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809533_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809527_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809530_dizelnaya-teplovaya-pushka.jpg</picture>
+        <picture>https://images.prom.ua/7794809531_dizelnaya-teplovaya-pushka.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11712</article>
         <stock_quantity>0</stock_quantity>
@@ -2693,20 +2799,26 @@
 <li>оригінальна упаковка.</li>
 </ul>
 <p><strong>KRAFT&DELE KD11712</strong> &mdash; потужний мобільний дизельний обігрівач із термостатом для швидкого нагрівання великих добре вентильованих робочих просторів.</p>]]></description_ua>
+        <param name="Бренд">Kraft&amp;Dele</param>
+        <param name="Модель">KD11712</param>
+        <param name="Тип палива">Дизель</param>
+        <param name="Теплова потужність">60 кВт</param>
+        <param name="Термостат">Так</param>
+        <param name="Напруга живлення">230 В</param>
       </offer>
       <offer id="3194636507" available="true">
         <price>4940</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7733255648dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094222dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094220dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094215dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094216dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094217dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094223dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094219dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094218dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7733255648_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094222_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094220_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094215_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094216_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094217_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094223_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094219_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706094218_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
         <vendor>CARWIN</vendor>
         <article>G1423</article>
         <stock_quantity>50</stock_quantity>
@@ -2762,16 +2874,16 @@
         <price>6110</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7706276600dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106304dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106303dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106299dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106298dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106301dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106305dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106300dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106306dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106302dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706276600_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106304_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106303_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106299_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106298_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106301_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106305_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106300_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106306_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7706106302_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
         <vendor>DRIVOR</vendor>
         <article>G1425</article>
         <stock_quantity>50</stock_quantity>
