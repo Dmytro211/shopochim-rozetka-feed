@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 18:08">
+<yml_catalog date="2026-12-04 19:17">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -2651,7 +2651,7 @@
         <param name="Тип пристрою">переносний дизельний повітряний обігрівач</param>
       </offer>
       <offer id="3235530030" available="false">
-        <price>17683</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7794809535_dizelnaya-teplovaya-pushka.jpg</picture>
