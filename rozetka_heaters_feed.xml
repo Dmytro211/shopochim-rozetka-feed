@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 12:07">
+<yml_catalog date="2026-12-04 12:32">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1288,7 +1288,7 @@
         <picture>https://images.prom.ua/7835061434_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11311</article>
-        <stock_quantity>28</stock_quantity>
+        <stock_quantity>27</stock_quantity>
         <name>Газовый инфракрасный обогреватель Kraft&amp;Dele KD11311 4,5 кВт</name>
         <name_ua>Газовий інфрачервоний обігрівач Kraft&amp;Dele KD11311 4,5 кВт</name_ua>
         <description><![CDATA[<div style="">
