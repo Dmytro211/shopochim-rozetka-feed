@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 11:57">
+<yml_catalog date="2026-12-05 13:05">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -917,7 +917,7 @@
         <picture>https://images.prom.ua/7659846447_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Black</vendor>
         <article>55063</article>
-        <stock_quantity>47</stock_quantity>
+        <stock_quantity>46</stock_quantity>
         <name>Газовая тепловая пушка BLACK 15 кВт со шлангом и редуктором</name>
         <name_ua>Газова теплова гармата BLACK 15 кВт зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. 55063) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
