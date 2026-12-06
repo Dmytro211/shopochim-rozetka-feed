@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 15:57">
+<yml_catalog date="2026-12-06 11:59">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -298,7 +298,7 @@
         <picture>https://images.prom.ua/7756497671_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1543</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Уличный газовый обогреватель Gordon G1543 Черный 13 кВт с защитным экраном</name>
         <name_ua>Вуличний газовий обігрівач Gordon G1543 Чорний 13 кВт із захисним екраном</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1543) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -2651,7 +2651,7 @@
         <param name="Тип пристрою">переносний дизельний повітряний обігрівач</param>
       </offer>
       <offer id="3235530030" available="false">
-        <price>17683</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7794809535_dizelnaya-teplovaya-pushka.jpg</picture>
