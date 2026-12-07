@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 15:26">
+<yml_catalog date="2026-12-07 16:52">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -917,7 +917,7 @@
         <picture>https://images.prom.ua/7659846447_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Black</vendor>
         <article>55063</article>
-        <stock_quantity>46</stock_quantity>
+        <stock_quantity>45</stock_quantity>
         <name>Газовая тепловая пушка BLACK 15 кВт со шлангом и редуктором</name>
         <name_ua>Газова теплова гармата BLACK 15 кВт зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. 55063) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -2815,7 +2815,7 @@
         <param name="Комплектація">РК-обігрівач KD11712 потужністю 60 кВт Оригінальна упаковка Інструкція польською мовою</param>
         <param name="Тип">дизельний обігрівач</param>
       </offer>
-      <offer id="3194636507" available="true">
+      <offer id="3194636507" available="false">
         <price>4940</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
@@ -2830,7 +2830,7 @@
         <picture>https://images.prom.ua/7706094218_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
         <vendor>CARWIN</vendor>
         <article>G1423</article>
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Автономный дизельный обогреватель CARWIN 9 кВт 12/24 В с пультом ДУ</name>
         <name_ua>Автономний дизельний обігрівач CARWIN 9 кВт 12/24 В з пультом ДК</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1423) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
