@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 15:25">
+<yml_catalog date="2026-12-08 15:54">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -2788,7 +2788,7 @@
         <picture>https://images.prom.ua/7706106302_avtonomnyj-otopitel-na.jpg</picture>
         <vendor>DRIVOR</vendor>
         <article>G1425</article>
-        <stock_quantity>26</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <name>Автономный дизельный обогреватель DRIVOR 9 кВт 12/24 В с пультом ДУ</name>
         <name_ua>Автономний дизельний обігрівач DRIVOR 9 кВт 12/24 В з пультом ДК</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1425) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
