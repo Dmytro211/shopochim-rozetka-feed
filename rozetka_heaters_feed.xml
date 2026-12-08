@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 12:59">
+<yml_catalog date="2026-12-08 14:17">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -126,16 +126,15 @@
         <price>5525</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
-        <picture>https://images.prom.ua/7660312869_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7735540771_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7660312848_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846444_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846446_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846440_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846441_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846443_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846445_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7659846447_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7660312848_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7959626397_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846444_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846446_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846440_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846441_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846443_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846445_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
+        <picture>https://images.prom.ua/7659846447_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
         <vendor>Black</vendor>
         <article>55064</article>
         <stock_quantity>22</stock_quantity>
@@ -143,19 +142,14 @@
         <name_ua>Газова теплова гармата BLACK 30 кВт зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. 55064) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Экономичный газовый обогреватель / Газовая тепловая пушка (дуйка) 30 кВт BLACK (Пропан/Бутан) + шланг и редуктор</strong></h2>
-
 <p data-end="240" data-start="27"><strong>Газовая тепловая пушка </strong><strong data-end="262" data-start="246">BLACK 30 кВт</strong>&nbsp;&mdash; это надежное и эффективное решение для быстрого обогрева и осушения нежилых помещений. Благодаря высокой мощности и продуманной конструкции устройство обеспечивает интенсивный поток теплого воздуха при экономичном потреблении газа.</p>
-
-<p data-end="240" data-start="27" style="text-align: center;"><img alt="" loading="lazy" src=" /></p>
-
+<p data-end="240" data-start="27" style="text-align: center;"><img alt="" loading="lazy" src="
 <p>&nbsp;</p>
-
 <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Преимущества:</span></strong></span></h3>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. 55064) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Економічний газовий обігрівач / Газова теплова гармата (дуйка) 30 кВт BLACK (Пропан/Бутан) + шланг і редуктор</strong></h2> <p data-end="240" data-start="27"><strong>Газова теплова гармата </strong><strong data-end="262" data-start="246">BLACK 30&nbsp;кВт</strong> &mdash; це надійне та ефективне рішення для швидкого обігріву й осушення нежитлових приміщень. Завдяки високій потужності та продуманій конструкції пристрій забезпечує інтенсивний потік теплого повітря при економному споживанні газу.</p> <p data-end="240" data-start="27" style="text-align: center;"><img alt="" loading="lazy" src=" /></p> <p>&nbsp;</p> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Переваги:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Економічний газовий обігрівач / Газова теплова гармата (дуйка) 30 кВт BLACK (Пропан/Бутан) + шланг і редуктор</strong></h2> <p data-end="240" data-start="27"><strong>Газова теплова гармата </strong><strong data-end="262" data-start="246">BLACK 30&nbsp;кВт</strong> &mdash; це надійне та ефективне рішення для швидкого обігріву й осушення нежитлових приміщень. Завдяки високій потужності та продуманій конструкції пристрій забезпечує інтенсивний потік теплого повітря при економному споживанні газу.</p> <p data-end="240" data-start="27" style="text-align: center;"><img alt="" loading="lazy" src=" <p>&nbsp;</p> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Переваги:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
         <param name="Бренд">BLACK</param>
         <param name="Вага (з упаковкою)">7,4 кг</param>
         <param name="Витрата палива">2,18 кг/год</param>
@@ -228,16 +222,16 @@
         <price>18590</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751162505_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162489_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162474_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162497_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162459_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162491_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162485_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162492_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162493_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
-        <picture>https://images.prom.ua/7751162494_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
+        <picture>https://images.prom.ua/7959664496_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162489_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162474_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162497_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162459_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162491_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162485_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162492_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162493_professionalnyj-terrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7751162494_professionalnyj-terrasnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1544</article>
         <stock_quantity>4</stock_quantity>
@@ -245,31 +239,20 @@
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1544 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1544) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Уличный газовый инфракрасный обогреватель Gordon 13 кВт с эффектом пламени и защитным экраном для террасы, балкона</strong></h2>
-
 <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Стильное решение для обогрева открытых пространств</span></strong></h3>
-
 <p>Газовый обогреватель с эффектом пламени и низкой прямоугольной конструкцией разработан для террас, патио и летних площадок заведений питания. Широкий корпус и элегантный дизайн отлично сочетаются с современным оформлением пространства, при этом обеспечивая эффективный источник тепла.</p>
-
-<p style="text-align: center;"><img alt="chatgpt_image_25_sent._2026_g._10_25_55.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p style="text-align: center;"><img alt="chatgpt_image_25_sent._2026_g._10_25_55.png" height="500" loading="lazy" src=" width="500"/></p>
 <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Эффектный очаг с видимым пламенем</span></strong></h3>
-
 <p>Расположенный по центру линейный очаг, заполненный декоративными камнями, создает длинное и равномерное пламя, которое придает окружающему пространству особую атмосферу. Закаленное стеклянное защитное стекло оберегает пламя от порывов ветра, не ограничивая его видимость и подчеркивая элегантный вид устройства.</p>
-
-<p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p>
-
+<p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p>
 <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Практичная конструкция и удобное управление</span></strong></h3>
-
 <p>Передняя панель управления обеспечивает легкий запуск и плавную регулировку интенсивности пламени. Стальной корпус скрывает место для газового баллона, благодаря чему обогреватель сохраняет эстетичный вид и остается удобным в ежедневном использовании как в частных, так и в коммерческих помещениях.</p>
-
-<p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p>
-
+<p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p>
 <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технические характеристики:</span></strong></span></h3>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1544) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Вуличний газовий інфрачервоний обігрівач Gordon 13 кВт з ефектом полум’я та захисним екраном для тераси, балкона, саду</strong></h2> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Стильне рішення для обігріву відкритих просторів</span></strong></h3> <p>Газовий обігрівач з ефектом полум&rsquo;я та низькою прямокутною конструкцією розроблений для терас, патіо та літніх майданчиків закладів харчування. Широкий корпус та елегантний дизайн чудово поєднуються із сучасним оформленням простору, водночас забезпечуючи ефективне джерело тепла.</p> <p style="text-align: center;"><img alt="chatgpt_image_25_sent._2026_g._10_25_55.png" height="500" loading="lazy" src=" width="500" /></p> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Ефектне вогнище з видимим полум&rsquo;ям</span></strong></h3> <p>Розташоване по центру лінійне вогнище, заповнене декоративними каменями, створює довге та рівномірне полум&rsquo;я, яке надає навколишньому простору особливої атмосфери. Загартоване скляне захисне скло оберігає полум&rsquo;я від поривів вітру, не обмежуючи його видимість та підкреслюючи елегантний вигляд пристрою.</p> <p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Практична конструкція та зручне керування</span></strong></h3> <p>Передня панель керування забезпечує легкий запуск та плавне регулювання інтенсивності полум&rsquo;я. Сталевий корпус приховує місце для газового балона, завдяки чому обігрівач зберігає естетичний вигляд і залишається зручним у щоденному використанні як у приватних, так і в комерційних приміщеннях.</p> <p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технічні характеристики:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Вуличний газовий інфрачервоний обігрівач Gordon 13 кВт з ефектом полум’я та захисним екраном для тераси, балкона, саду</strong></h2> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Стильне рішення для обігріву відкритих просторів</span></strong></h3> <p>Газовий обігрівач з ефектом полум&rsquo;я та низькою прямокутною конструкцією розроблений для терас, патіо та літніх майданчиків закладів харчування. Широкий корпус та елегантний дизайн чудово поєднуються із сучасним оформленням простору, водночас забезпечуючи ефективне джерело тепла.</p> <p style="text-align: center;"><img alt="chatgpt_image_25_sent._2026_g._10_25_55.png" height="500" loading="lazy" src=" width="500"/></p> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Ефектне вогнище з видимим полум&rsquo;ям</span></strong></h3> <p>Розташоване по центру лінійне вогнище, заповнене декоративними каменями, створює довге та рівномірне полум&rsquo;я, яке надає навколишньому простору особливої атмосфери. Загартоване скляне захисне скло оберігає полум&rsquo;я від поривів вітру, не обмежуючи його видимість та підкреслюючи елегантний вигляд пристрою.</p> <p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Практична конструкція та зручне керування</span></strong></h3> <p>Передня панель керування забезпечує легкий запуск та плавне регулювання інтенсивності полум&rsquo;я. Сталевий корпус приховує місце для газового балона, завдяки чому обігрівач зберігає естетичний вигляд і залишається зручним у щоденному використанні як у приватних, так і в комерційних приміщеннях.</p> <p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технічні характеристики:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
         <param name="Виробник">Gordon</param>
         <param name="Витрата палива">G30 (бутан) — 946 г/год, G31 (пропан) — 929 г/год</param>
         <param name="Габаритні розміри">109 × 56 × 77 см</param>
@@ -514,15 +497,15 @@
         <price>8970</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751045392_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027715_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027716_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027720_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027727_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027730_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027733_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027736_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751027748_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7959649287_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027715_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027716_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027720_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027727_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027730_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027733_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027736_terrasnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7751027748_terrasnyj-gazovyj-obogrevatel.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1185</article>
         <stock_quantity>10</stock_quantity>
@@ -531,30 +514,20 @@
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1185) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Террасный уличный газовый обогреватель-пирамида Gordon 13 кВт с эффектом пламени (мод. G1185)</strong></h2>
 <p style="text-align: center;"><span style="font-size:20px;"><strong><span style="background-color:#ffff99;">Уличный обогреватель Gordon мощностью 13 кВт -&nbsp;тепло и атмосфера в любую погоду!</span></strong></span></p>
-
 <p data-end="606" data-start="178" style="text-align: justify;"><strong>Уличный газовый обогреватель </strong>&mdash; идеальное решение для тех, кто хочет создать комфорт и уют в прохладные дни. Благодаря компактной и элегантной конструкции он отлично подходит для террас, балконов, беседок, частных дворов и летних площадок ресторанов.&nbsp;Живое пламя внутри прозрачной камеры не только согревает, но и создает стильный декоративный эффект, добавляя атмосферности вечерним встречам на свежем воздухе.</p>
-
 <p data-end="672" data-start="613"><strong>Обогреватель изготовлен из стали с прочным порошковым покрытием, </strong>обеспечивающий высокую устойчивость к коррозии и погодным условиям. <strong>Мощность </strong><strong data-end="821" data-start="808">13 кВт</strong> позволяет быстро прогревать малые и средние территории, делая пребывание на улице приятным в холодное время.</p>
-
-<p data-end="672" data-start="613" style="text-align: center;"><img alt="4.png" height="450" loading="lazy" src=" width="394" /></p>
-
+<p data-end="672" data-start="613" style="text-align: center;"><img alt="4.png" height="450" loading="lazy" src=" width="394"/></p>
 <p><strong><span style="background-color:#ffff99;">Для безопасной работы обогреватель оснащен:</span></strong></p>
-
 <p data-end="1021" data-start="976"><strong>✓</strong>&nbsp;<strong>З</strong><strong data-end="996" data-start="976">ащитной&nbsp;решеткой</strong>, который огороживает пламя.</p>
-
 <p data-end="1085" data-start="1024"><strong>✓</strong>&nbsp;<strong>Стой</strong><strong data-end="1055" data-start="1024">кой, расширенной основой</strong>, которая предотвращает опрокидывание.</p>
-
 <p data-end="1186" data-start="1088"><strong>✓</strong>&nbsp;<strong>Удобным</strong><strong data-end="1138" data-start="1088"><strong>&nbsp;</strong>механизмом подключения газового баллона</strong>, подходящая как для пропана, так и для бутана.</p>
-
-<p style="text-align: center;"><img alt="2.png" height="450" loading="lazy" src=" width="394" />&nbsp;<img alt="3.png" height="470" loading="lazy" src=" width="394" /></p>
-
+<p style="text-align: center;"><img alt="2.png" height="450" loading="lazy" src=" width="394"/>&nbsp;<img alt="3.png" height="470" loading="lazy" src=" width="394"/></p>
 <p><strong data-end="952" data-start="926"><span style="background-color:#ffff99;">Характеристики:</span></strong></p>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1185) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
 <h2 style="text-align: center;"><strong>Терасний вуличний газовий обігрівач-піраміда Gordon 13 кВт з ефектом полум’я для обігріву приміщень та терас</strong></h2>
-<p style="text-align: center;"><span style="font-size:20px;"><strong><span style="background-color:#ffff99;">Вуличний обігрівач Gordon потужністю 13 кВт -&nbsp;тепло і атмосфера в будь-яку погоду!</span></strong></span></p> <p data-end="606" data-start="178" style="text-align: justify;"><strong>Вуличний газовий обігрівач </strong>&mdash; ідеальне рішення для тих, хто хоче створити комфорт і затишок у прохолодні дні. Завдяки компактній та елегантній конструкції він чудово підходить для терас, балконів, альтанок, приватних дворів та літніх майданчиків ресторанів.&nbsp;Живе полум&rsquo;я всередині прозорої камери не лише зігріває, а й створює стильний декоративний ефект, додаючи атмосферності вечірнім зустрічам на свіжому повітрі.</p> <p data-end="672" data-start="613"><strong>Обігрівач виготовлений зі сталі з міцним порошковим покриттям, </strong>що забезпечує високу стійкість до корозії та погодних умов. <strong>Потужність </strong><strong data-end="821" data-start="808">13 кВт</strong> дозволяє швидко прогрівати малі й середні території, роблячи перебування на вулиці приємним у холодну пору.</p> <p data-end="672" data-start="613" style="text-align: center;"><img alt="4.png" height="450" loading="lazy" src=" width="394" /></p> <p><strong><span style="background-color:#ffff99;">Для безпечної роботи обігрівач оснащений:</span></strong></p> <p data-end="1021" data-start="976"><strong>✓</strong>&nbsp;<strong>З</strong><strong data-end="996" data-start="976">ахисною решіткою</strong>, що огороджує полум&rsquo;я.</p> <p data-end="1085" data-start="1024"><strong>✓</strong>&nbsp;<strong>С</strong><strong data-end="1055" data-start="1024">тійкою, розширеною основою</strong>, яка запобігає перекиданню.</p> <p data-end="1186" data-start="1088"><strong>✓</strong>&nbsp;<strong>З</strong><strong data-end="1138" data-start="1088">ручним механізмом підключення газового балона</strong>, що підходить як для пропану, так і для бутану.</p> <p style="text-align: center;"><img alt="2.png" height="400" loading="lazy" src=" width="350" />&nbsp;<img alt="3.png" height="400" loading="lazy" src=" width="350" /></p> <p><strong data-end="952" data-start="926"><span style="background-color:#ffff99;">Характеристики:</span></strong></p> <ul> </ul></div>]]></description_ua>
+<p style="text-align: center;"><span style="font-size:20px;"><strong><span style="background-color:#ffff99;">Вуличний обігрівач Gordon потужністю 13 кВт -&nbsp;тепло і атмосфера в будь-яку погоду!</span></strong></span></p> <p data-end="606" data-start="178" style="text-align: justify;"><strong>Вуличний газовий обігрівач </strong>&mdash; ідеальне рішення для тих, хто хоче створити комфорт і затишок у прохолодні дні. Завдяки компактній та елегантній конструкції він чудово підходить для терас, балконів, альтанок, приватних дворів та літніх майданчиків ресторанів.&nbsp;Живе полум&rsquo;я всередині прозорої камери не лише зігріває, а й створює стильний декоративний ефект, додаючи атмосферності вечірнім зустрічам на свіжому повітрі.</p> <p data-end="672" data-start="613"><strong>Обігрівач виготовлений зі сталі з міцним порошковим покриттям, </strong>що забезпечує високу стійкість до корозії та погодних умов. <strong>Потужність </strong><strong data-end="821" data-start="808">13 кВт</strong> дозволяє швидко прогрівати малі й середні території, роблячи перебування на вулиці приємним у холодну пору.</p> <p data-end="672" data-start="613" style="text-align: center;"><img alt="4.png" height="450" loading="lazy" src=" width="394"/></p> <p><strong><span style="background-color:#ffff99;">Для безпечної роботи обігрівач оснащений:</span></strong></p> <p data-end="1021" data-start="976"><strong>✓</strong>&nbsp;<strong>З</strong><strong data-end="996" data-start="976">ахисною решіткою</strong>, що огороджує полум&rsquo;я.</p> <p data-end="1085" data-start="1024"><strong>✓</strong>&nbsp;<strong>С</strong><strong data-end="1055" data-start="1024">тійкою, розширеною основою</strong>, яка запобігає перекиданню.</p> <p data-end="1186" data-start="1088"><strong>✓</strong>&nbsp;<strong>З</strong><strong data-end="1138" data-start="1088">ручним механізмом підключення газового балона</strong>, що підходить як для пропану, так і для бутану.</p> <p style="text-align: center;"><img alt="2.png" height="400" loading="lazy" src=" width="350"/>&nbsp;<img alt="3.png" height="400" loading="lazy" src=" width="350"/></p> <p><strong data-end="952" data-start="926"><span style="background-color:#ffff99;">Характеристики:</span></strong></p> <ul> </ul></div>]]></description_ua>
         <param name="Витрата палива">Бутан: 728 г/год</param>
         <param name="Загальна висота">134 см</param>
         <param name="Захисна сітка">Ø 38 × 57 см</param>
@@ -570,15 +543,15 @@
         <price>5096</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7796171704_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171703_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171708_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171726_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171686_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171698_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171700_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171705_mobilnyj-gazovyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7796171706_mobilnyj-gazovyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7959399069_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171703_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171708_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171726_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171686_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171698_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171700_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171705_portativnyj-keramicheskij-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7796171706_portativnyj-keramicheskij-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1558</article>
         <stock_quantity>15</stock_quantity>
@@ -646,14 +619,14 @@
         <price>2145</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7735584862_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123298_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123134_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123129_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123126_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123131_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123133_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7657123141_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7959642659_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123298_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123134_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123129_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123126_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123131_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123133_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7657123141_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
         <vendor>Ravanson</vendor>
         <article>BRI-85N</article>
         <stock_quantity>50</stock_quantity>
@@ -661,38 +634,27 @@
         <name_ua>Газовий інфрачервоний обігрівач RAVANSON BRI-85N 3,4 кВт з редуктором Bradas 30 мбар</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. BRI-85N) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Газовый инфракрасный обогреватель 3.4 кВт RAVANSON BRI-85N + газовый редуктор Bradas 30 мбар, 24,5 см</strong></h2>
-
 <h3 data-end="585" data-start="38"><strong data-end="62" data-start="38">►&nbsp;<span style="background-color:#ecf0f1;">Безопасность использования</span></strong></h3>
-
 <p data-end="585" data-start="38">Газовый инфракрасный обогреватель <strong data-end="117" data-start="97">RAVANSON BRI-85N</strong> &mdash; это легкое и компактное устройство, предназначенное для обогрева помещений, таких как офисы, магазины, склады или производственные цеха. Оснащен кронштейном для крепления на газовом баллоне, он обеспечивает простой монтаж и высокую мобильность. Использование термоэлектрического клапана повышает безопасность эксплуатации, автоматически перекрывая подачу газа по мере необходимости. Благодаря компактным размерам и малому весу &mdash; <strong data-end="526" data-start="516">1,7 кг</strong> &mdash; устройство удобное и практичное в ежедневном использовании.</p>
-
 <h3 data-end="1022" data-start="587"><strong data-end="612" data-start="587">►&nbsp;<span style="background-color:#ecf0f1;">Эффективный обогрев</span></strong></h3>
-
-<p data-end="1022" data-start="587">Обогреватель имеет максимальную тепловую мощность <strong data-end="671" data-start="660">3.4 кВт</strong>, что позволяет эффективно обогревать помещение с радиусом действия до <strong data-end="747" data-start="735">2 метров</strong>. Потребление газа на уровне <strong data-end="789" data-start="774">0.20 кг/ч</strong> делает его экономичным в эксплуатации. Работает на газе <strong data-end="871" data-start="845">пропан-бутан G30 (LPG)</strong> при номинальном давлении <strong data-end="906" data-start="895">30&nbsp;мбар</strong>, обеспечивая стабильную и эффективную работу.<br data-end="954" data-start="951" />
+<p data-end="1022" data-start="587">Обогреватель имеет максимальную тепловую мощность <strong data-end="671" data-start="660">3.4 кВт</strong>, что позволяет эффективно обогревать помещение с радиусом действия до <strong data-end="747" data-start="735">2 метров</strong>. Потребление газа на уровне <strong data-end="789" data-start="774">0.20 кг/ч</strong> делает его экономичным в эксплуатации. Работает на газе <strong data-end="871" data-start="845">пропан-бутан G30 (LPG)</strong> при номинальном давлении <strong data-end="906" data-start="895">30&nbsp;мбар</strong>, обеспечивая стабильную и эффективную работу.<br data-end="954" data-start="951"/>
 Габариты устройства: <strong data-end="1021" data-start="973">ширина 330 мм, глубина 100 мм, высота 245 мм</strong>.</p>
-
-<p data-end="1022" data-start="587" style="text-align: center;"><img alt="promiennik_ravanson_bri_85n_front_2.jpg" height="450" loading="lazy" src=" width="500" /></p>
-
-<p data-end="1022" data-start="587" style="text-align: center;"><img alt="photo_5427140896391630997_x.jpg" height="550" loading="lazy" src=" width="500" /></p>
-
+<p data-end="1022" data-start="587" style="text-align: center;"><img alt="promiennik_ravanson_bri_85n_front_2.jpg" height="450" loading="lazy" src=" width="500"/></p>
+<p data-end="1022" data-start="587" style="text-align: center;"><img alt="photo_5427140896391630997_x.jpg" height="550" loading="lazy" src=" width="500"/></p>
 <p data-end="1022" data-start="587"><strong><span style="background-color:#ecf0f1;">Газовый редуктор</span></strong><span style="background-color:#ecf0f1;"> </span><strong data-end="86" data-start="76"><span style="background-color:#ecf0f1;">Bradas</span></strong> обеспечивает <strong data-end="149" data-start="98">стабильную подачу газа и высокий уровень безопасности</strong> при работе с газовыми приборами. Встроенный <strong data-end="219" data-start="198">предохранительный клапан</strong> автоматически реагирует на превышение допустимого потребления, снижая риск аварий и гарантируя надежную эксплуатацию каждый день.</p>
-
 <h3><strong data-end="1272" data-start="1260"><span style="background-color:#ffff99;">Преимущества редуктора:</span></strong></h3>
-
-<p data-end="1562" data-start="1274">✔ Предохранительный клапан для повышенного уровня безопасности<br data-end="1326" data-start="1323" />
-✔ Стабильное рабочее давление <strong data-end="1363" data-start="1352">30&nbsp;мбар</strong><br data-end="1366" data-start="1363" />
-✔ Производительность к <strong data-end="1400" data-start="1386">1.5 кг/ч</strong><br data-end="1403" data-start="1400" />
-✔ Совместимость с баллонами до <strong data-end="1439" data-start="1430">11 кг</strong><br data-end="1442" data-start="1439" />
-✔ Универсальная резьба <strong data-end="1479" data-start="1468">21,8 мм</strong><br data-end="1482" data-start="1479" />
-✔ Легкая установка и удобное использование<br data-end="1525" data-start="1522" />
+<p data-end="1562" data-start="1274">✔ Предохранительный клапан для повышенного уровня безопасности<br data-end="1326" data-start="1323"/>
+✔ Стабильное рабочее давление <strong data-end="1363" data-start="1352">30&nbsp;мбар</strong><br data-end="1366" data-start="1363"/>
+✔ Производительность к <strong data-end="1400" data-start="1386">1.5 кг/ч</strong><br data-end="1403" data-start="1400"/>
+✔ Совместимость с баллонами до <strong data-end="1439" data-start="1430">11 кг</strong><br data-end="1442" data-start="1439"/>
+✔ Универсальная резьба <strong data-end="1479" data-start="1468">21,8 мм</strong><br data-end="1482" data-start="1479"/>
+✔ Легкая установка и удобное использование<br data-end="1525" data-start="1522"/>
 ✔ Соответствие стандарту <strong data-end="1562" data-start="1551">EN16129</strong></p>
-
 <h3><strong data-end="1155" data-start="1128"><span style="background-color:#ffff99;">Технические характеристики обогревателя:</span></strong></h3>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. BRI-85N) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Газовий інфрачервоний обігрівач 3,4 кВт RAVANSON BRI-85N + газовий редуктор Bradas 30 мбар, 24,5 см</strong></h2> <h3 data-end="585" data-start="38"><strong data-end="62" data-start="38">►&nbsp;<span style="background-color:#ecf0f1;">Безпека використання</span></strong></h3> <p data-end="585" data-start="38">Газовий інфрачервоний обігрівач <strong data-end="117" data-start="97">RAVANSON BRI-85N</strong> &mdash; це легкий і компактний пристрій, призначений для обігріву приміщень, таких як офіси, магазини, склади або виробничі цехи. Оснащений кронштейном для кріплення на газовому балоні, він забезпечує простий монтаж і високу мобільність. Використання термоелектричного клапана підвищує безпеку експлуатації, автоматично перекриваючи подачу газу у разі потреби. Завдяки компактним розмірам і малій вазі &mdash; <strong data-end="526" data-start="516">1,7 кг</strong> &mdash; пристрій зручний та практичний у щоденному використанні.</p> <h3 data-end="1022" data-start="587"><strong data-end="612" data-start="587">►&nbsp;<span style="background-color:#ecf0f1;">Ефективний обігрів</span></strong></h3> <p data-end="1022" data-start="587">Обігрівач має максимальну теплову потужність <strong data-end="671" data-start="660">3,4 кВт</strong>, що дозволяє ефективно обігрівати приміщення з радіусом дії до <strong data-end="747" data-start="735">2 метрів</strong>. Споживання газу на рівні <strong data-end="789" data-start="774">0,20 кг/год</strong> робить його економічним в експлуатації. Працює на газі <strong data-end="871" data-start="845">пропан-бутан G30 (LPG)</strong> при номінальному тиску <strong data-end="906" data-start="895">30&nbsp;мбар</strong>, забезпечуючи стабільну та ефективну роботу.<br data-end="954" data-start="951" /> Габарити пристрою: <strong data-end="1021" data-start="973">ширина 330 мм, глибина 100 мм, висота 245 мм</strong>.</p> <p data-end="1022" data-start="587" style="text-align: center;"><img alt="promiennik_ravanson_bri_85n_front_2.jpg" height="449" loading="lazy" src=" width="550" /></p> <p data-end="1022" data-start="587" style="text-align: center;"><img alt="photo_5427140896391630997_x.jpg" height="450" loading="lazy" src=" width="500" /></p> <p data-end="1022" data-start="587"><strong><span style="background-color:#ecf0f1;">Газовий редуктор</span></strong><span style="background-color:#ecf0f1;"> </span><strong data-end="86" data-start="76"><span style="background-color:#ecf0f1;">Bradas</span></strong><span style="background-color:#ecf0f1;"> </span>забезпечує <strong data-end="149" data-start="98">стабільну подачу газу та високий рівень безпеки</strong> під час роботи з газовими приладами. Вбудований <strong data-end="219" data-start="198">запобіжний клапан</strong> автоматично реагує на перевищення допустимого споживання, знижуючи ризик аварій і гарантуючи надійну експлуатацію щодня.</p> <h3><strong data-end="1272" data-start="1260"><span style="background-color:#ffff99;">Переваги редуктора:</span></strong></h3> <p data-end="1562" data-start="1274">✔ Запобіжний клапан для підвищеного рівня безпеки<br data-end="1326" data-start="1323" /> ✔ Стабільний робочий тиск <strong data-end="1363" data-start="1352">30&nbsp;мбар</strong><br data-end="1366" data-start="1363" /> ✔ Продуктивність до <strong data-end="1400" data-start="1386">1,5 кг/год</strong><br data-end="1403" data-start="1400" /> ✔ Сумісність з балонами до <strong data-end="1439" data-start="1430">11 кг</strong><br data-end="1442" data-start="1439" /> ✔ Універсальне різьблення <strong data-end="1479" data-start="1468">21,8 мм</strong><br data-end="1482" data-start="1479" /> ✔ Легка установка та зручне використання<br data-end="1525" data-start="1522" /> ✔ Відповідність стандарту <strong data-end="1562" data-start="1551">EN16129</strong></p> <h3><strong data-end="1155" data-start="1128"><span style="background-color:#ffff99;">Технічні характеристики обігрівача:</span></strong></h3> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Газовий інфрачервоний обігрівач 3,4 кВт RAVANSON BRI-85N + газовий редуктор Bradas 30 мбар, 24,5 см</strong></h2> <h3 data-end="585" data-start="38"><strong data-end="62" data-start="38">►&nbsp;<span style="background-color:#ecf0f1;">Безпека використання</span></strong></h3> <p data-end="585" data-start="38">Газовий інфрачервоний обігрівач <strong data-end="117" data-start="97">RAVANSON BRI-85N</strong> &mdash; це легкий і компактний пристрій, призначений для обігріву приміщень, таких як офіси, магазини, склади або виробничі цехи. Оснащений кронштейном для кріплення на газовому балоні, він забезпечує простий монтаж і високу мобільність. Використання термоелектричного клапана підвищує безпеку експлуатації, автоматично перекриваючи подачу газу у разі потреби. Завдяки компактним розмірам і малій вазі &mdash; <strong data-end="526" data-start="516">1,7 кг</strong> &mdash; пристрій зручний та практичний у щоденному використанні.</p> <h3 data-end="1022" data-start="587"><strong data-end="612" data-start="587">►&nbsp;<span style="background-color:#ecf0f1;">Ефективний обігрів</span></strong></h3> <p data-end="1022" data-start="587">Обігрівач має максимальну теплову потужність <strong data-end="671" data-start="660">3,4 кВт</strong>, що дозволяє ефективно обігрівати приміщення з радіусом дії до <strong data-end="747" data-start="735">2 метрів</strong>. Споживання газу на рівні <strong data-end="789" data-start="774">0,20 кг/год</strong> робить його економічним в експлуатації. Працює на газі <strong data-end="871" data-start="845">пропан-бутан G30 (LPG)</strong> при номінальному тиску <strong data-end="906" data-start="895">30&nbsp;мбар</strong>, забезпечуючи стабільну та ефективну роботу.<br data-end="954" data-start="951"/> Габарити пристрою: <strong data-end="1021" data-start="973">ширина 330 мм, глибина 100 мм, висота 245 мм</strong>.</p> <p data-end="1022" data-start="587" style="text-align: center;"><img alt="promiennik_ravanson_bri_85n_front_2.jpg" height="449" loading="lazy" src=" width="550"/></p> <p data-end="1022" data-start="587" style="text-align: center;"><img alt="photo_5427140896391630997_x.jpg" height="450" loading="lazy" src=" width="500"/></p> <p data-end="1022" data-start="587"><strong><span style="background-color:#ecf0f1;">Газовий редуктор</span></strong><span style="background-color:#ecf0f1;"> </span><strong data-end="86" data-start="76"><span style="background-color:#ecf0f1;">Bradas</span></strong><span style="background-color:#ecf0f1;"> </span>забезпечує <strong data-end="149" data-start="98">стабільну подачу газу та високий рівень безпеки</strong> під час роботи з газовими приладами. Вбудований <strong data-end="219" data-start="198">запобіжний клапан</strong> автоматично реагує на перевищення допустимого споживання, знижуючи ризик аварій і гарантуючи надійну експлуатацію щодня.</p> <h3><strong data-end="1272" data-start="1260"><span style="background-color:#ffff99;">Переваги редуктора:</span></strong></h3> <p data-end="1562" data-start="1274">✔ Запобіжний клапан для підвищеного рівня безпеки<br data-end="1326" data-start="1323"/> ✔ Стабільний робочий тиск <strong data-end="1363" data-start="1352">30&nbsp;мбар</strong><br data-end="1366" data-start="1363"/> ✔ Продуктивність до <strong data-end="1400" data-start="1386">1,5 кг/год</strong><br data-end="1403" data-start="1400"/> ✔ Сумісність з балонами до <strong data-end="1439" data-start="1430">11 кг</strong><br data-end="1442" data-start="1439"/> ✔ Універсальне різьблення <strong data-end="1479" data-start="1468">21,8 мм</strong><br data-end="1482" data-start="1479"/> ✔ Легка установка та зручне використання<br data-end="1525" data-start="1522"/> ✔ Відповідність стандарту <strong data-end="1562" data-start="1551">EN16129</strong></p> <h3><strong data-end="1155" data-start="1128"><span style="background-color:#ffff99;">Технічні характеристики обігрівача:</span></strong></h3> <ul> </ul></div>]]></description_ua>
         <param name="Вага">1,7 кг</param>
         <param name="Вага з упаковкою">1,95 кг</param>
         <param name="Висота">24,5 см</param>
@@ -719,16 +681,16 @@
         <price>10075</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7756370481_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450666_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450670_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450672_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450668_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450667_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450669_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450673_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450674_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7754450679_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7959652261_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450666_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450670_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450672_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450668_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450667_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450669_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450673_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450674_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
+        <picture>https://images.prom.ua/7754450679_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1537</article>
         <stock_quantity>7</stock_quantity>
@@ -736,31 +698,20 @@
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1537 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1537) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Террасный уличный газовый обогреватель-пирамида 13 кВт Gordon с эффектом пламени и защитной решеткой для сада, террасы</strong></h2>
-
 <h3 style="text-align: center;"><strong>&nbsp;</strong>🔥&nbsp;<strong><span style="background-color:#dddddd;">Мощное тепло для прохладных вечеров</span></strong></h3>
-
 <p>Газовый уличный обогреватель мощностью <strong data-end="196" data-start="186">13 кВт</strong> создан для комфортного отдыха на открытом воздухе. Цилиндрическая горелка защищена прочной металлической решеткой, которая уменьшает риск случайного контакта и при этом обеспечивает эффективную передачу тепла. Обогреватель отлично подходит для <strong data-end="508" data-start="434">террас, беседок, садов, дворов и летних площадок кафе и ресторанов</strong>.</p>
-
-<p data-end="516" data-start="48" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="516" data-start="48" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p>
 <h3 style="text-align: center;">🔥<strong>&nbsp;<span style="background-color:#dddddd;">Удобное и безопасное управлени</span>е</strong></h3>
-
 <p>Защитная металлическая решетка закрывает горелку, а удобная поворотная ручка позволяет регулировать интенсивность пламени и уровень нагрева. Конструкция предусматривает специальное место для установки газового баллона внутри корпуса &ndash; это помогает сохранить опрятный внешний вид и не занимает лишнего пространства.</p>
-
-<h3 data-end="495" data-section-id="sxnl0s" data-start="461" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></h3>
-
+<h3 data-end="495" data-section-id="sxnl0s" data-start="461" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></h3>
 <h3 style="text-align: center;">🔥<strong>&nbsp;<span style="background-color:#dddddd;">Современный дизайн и прочная конструкция</span></strong></h3>
-
 <p dir="auto">Лаконичный дизайн и <strong data-end="940" data-start="915">матовое черное покрытие</strong> легко сочетаются с разными стилями оформления террас и садовых зон. Корпус изготовлен из стали с порошковой покраской, а устойчивое основание обеспечивает стабильность во время эксплуатации.</p>
-
-<p data-end="1304" data-start="979" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" />&nbsp;</p>
-
+<p data-end="1304" data-start="979" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/>&nbsp;</p>
 <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технические характеристики:</span></strong></span></h3>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1537) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Терасний вуличний газовий обігрівач-піраміда 13 кВт Gordon з ефектом полум’я та захисною решіткою для саду, тераси</strong></h2> <h3 style="text-align: center;">🔥<strong>&nbsp;<span style="background-color:#dddddd;">Потужне тепло для прохолодних вечорів</span></strong></h3> <p>Газовий вуличний обігрівач потужністю <strong data-end="196" data-start="186">13 кВт</strong> створений для комфортного відпочинку на відкритому повітрі. Циліндричний пальник захищений міцною металевою решіткою, яка зменшує ризик випадкового контакту та водночас забезпечує ефективну передачу тепла. Обігрівач чудово підходить для <strong data-end="508" data-start="434">терас, альтанок, садів, дворів та літніх майданчиків кафе й ресторанів</strong>.</p> <p data-end="355" data-start="49" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p> <p data-end="355" data-start="49" dir="auto" style="text-align: center;">🔥<strong>&nbsp;<span style="background-color:#dddddd;">Зручне та безпечне керування</span></strong></p> <p>Захисна металева решітка закриває пальник, а зручна поворотна ручка дозволяє регулювати інтенсивність полум&rsquo;я та рівень нагріву. Конструкція передбачає спеціальне місце для встановлення газового балона всередині корпусу &mdash; це допомагає зберегти охайний зовнішній вигляд і не займає зайвого простору.</p> <p data-end="459" data-start="303" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p> <p data-end="459" data-start="303" dir="auto" style="text-align: center;">🔥&nbsp;<strong><span style="background-color:#dddddd;">Сучасний дизайн і міцна конструкція</span></strong></p> <p dir="auto">Лаконічний дизайн та <strong data-end="940" data-start="915">матове чорне покриття</strong> легко поєднуються з різними стилями оформлення терас та садових зон. Корпус виготовлений зі сталі з порошковим фарбуванням, а стійка основа забезпечує стабільність під час експлуатації.</p> <p data-end="999" data-start="738" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" />&nbsp;&nbsp;&nbsp;</p> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технічні характеристики:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Терасний вуличний газовий обігрівач-піраміда 13 кВт Gordon з ефектом полум’я та захисною решіткою для саду, тераси</strong></h2> <h3 style="text-align: center;">🔥<strong>&nbsp;<span style="background-color:#dddddd;">Потужне тепло для прохолодних вечорів</span></strong></h3> <p>Газовий вуличний обігрівач потужністю <strong data-end="196" data-start="186">13 кВт</strong> створений для комфортного відпочинку на відкритому повітрі. Циліндричний пальник захищений міцною металевою решіткою, яка зменшує ризик випадкового контакту та водночас забезпечує ефективну передачу тепла. Обігрівач чудово підходить для <strong data-end="508" data-start="434">терас, альтанок, садів, дворів та літніх майданчиків кафе й ресторанів</strong>.</p> <p data-end="355" data-start="49" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p> <p data-end="355" data-start="49" dir="auto" style="text-align: center;">🔥<strong>&nbsp;<span style="background-color:#dddddd;">Зручне та безпечне керування</span></strong></p> <p>Захисна металева решітка закриває пальник, а зручна поворотна ручка дозволяє регулювати інтенсивність полум&rsquo;я та рівень нагріву. Конструкція передбачає спеціальне місце для встановлення газового балона всередині корпусу &mdash; це допомагає зберегти охайний зовнішній вигляд і не займає зайвого простору.</p> <p data-end="459" data-start="303" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p> <p data-end="459" data-start="303" dir="auto" style="text-align: center;">🔥&nbsp;<strong><span style="background-color:#dddddd;">Сучасний дизайн і міцна конструкція</span></strong></p> <p dir="auto">Лаконічний дизайн та <strong data-end="940" data-start="915">матове чорне покриття</strong> легко поєднуються з різними стилями оформлення терас та садових зон. Корпус виготовлений зі сталі з порошковим фарбуванням, а стійка основа забезпечує стабільність під час експлуатації.</p> <p data-end="999" data-start="738" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/>&nbsp;&nbsp;&nbsp;</p> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технічні характеристики:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
         <param name="Виробник">Gordon</param>
         <param name="Висота">135 см</param>
         <param name="Витрата палива">G30 (бутан) — 728 г/год, G31 (пропан) — 715 г/год</param>
@@ -949,48 +900,22 @@
         <price>14755</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
-        <picture>https://images.prom.ua/7751245326_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210644_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210637_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210640_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210651_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210656_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210668_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210671_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210648_terrasnyj-ulichnyj-gazovyj.jpg</picture>
-        <picture>https://images.prom.ua/7751210666_terrasnyj-ulichnyj-gazovyj.jpg</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-38742606224045_+64a0eaddaf.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-55818321166392_+ced74f7a74.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-66211855989754_+fae801b406.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-59715652832584_+9dc4d8ee30.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-39727257459563_+d53179fcbd.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-23016356653753_+5199e43a72.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-22641875884678_+7699185e45.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-23368975673965_+592982fa78.png</picture>
+        <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-51999124216592_+b4a2c646ae.png</picture>
         <vendor>Gordon</vendor>
         <article>G1541</article>
         <stock_quantity>8</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1541 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1541 Чорний 13 кВт</name_ua>
-        <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1541) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
-<h2 style="text-align: center;"><strong>Террасный уличный газовый обогреватель-пирамида Gordon 13 кВт с эффектом пламени и защитным экраном для сада, террасы</strong></h2>
-
-<h3>🔥<strong>&nbsp;Идеальное место для отдыха на открытом воздухе</strong></h3>
-
-<p>Элегантный уличный обогреватель с эффектом пламени в современном исполнении. Центральная горелка, окруженная декоративными лавовыми камнями, создает эффект настоящего очага без дыма и искр. Это отличное решение для террас, патио и зон отдыха в саду.</p>
-
-<p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p>
-
-<h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Современный дизайн</span></strong></h3>
-
-<p>Стеклянный защитный экран предохраняет пламя от ветра, а минималистичная черная конструкция отлично сочетается с современными садовыми мебелью и зонами отдыха.</p>
-
-<h3 data-end="495" data-section-id="sxnl0s" data-start="461" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></h3>
-
-<h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Комфортный обогрев без дыма</span></strong></h3>
-
-<p>Газовая горелка запускается с помощью удобной ручки, а плавная регулировка позволяет контролировать высоту пламени и интенсивность тепла. Внутренний отсек позволяет эстетически скрыть газовый баллон, сохраняя стильный вид всего стола.</p>
-
-<h3 data-end="771" data-section-id="fud3jg" data-start="741" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></h3>
-
-<h3><strong><span style="background-color:#ffff99;">Технические характеристики:</span></strong></h3>
-
-<ul>
-	</ul></div>]]></description>
-        <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1541) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Терасний вуличний газовий обігрівач-піраміда Gordon 13 кВт з ефектом полум’я та захисним екраном для саду, тераси</strong></h2> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Ідеальне місце для відпочинку просто неба</span></strong></h3> <p>Елегантний вуличний обігрівач з ефектом полум&rsquo;я у сучасному виконанні. Центральний пальник, оточений декоративними лавовими каменями, створює ефект справжнього вогнища без диму та іскор. Це чудове рішення для терас, патіо та зон відпочинку в саду.</p> <p style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Сучасний дизайн</span></strong></h3> <p data-end="459" data-start="303" dir="auto">Скляний захисний екран оберігає полум&rsquo;я від вітру, а мінімалістична чорна конструкція чудово поєднується із сучасними садовими меблями та зонами відпочинку.</p> <h3 data-end="495" data-section-id="sxnl0s" data-start="461" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></h3> <h3>🔥<strong>&nbsp;<span style="background-color:#dddddd;">Комфортний обігрів без диму</span></strong></h3> <p data-end="739" data-start="497" dir="auto">Газовий пальник запускається за допомогою зручної ручки, а плавне регулювання дозволяє контролювати висоту полум&rsquo;я та інтенсивність тепла. Внутрішній відсік дає змогу естетично приховати газовий балон, зберігаючи стильний вигляд усього столу.</p> <h3 data-end="771" data-section-id="fud3jg" data-start="741" dir="auto" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></h3> <h3><span style="font-size:18px;"><strong><span style="background-color:#ffff99;">Технічні характеристики:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
+        <description><![CDATA[System.Xml.XmlElement]]></description>
+        <description_ua><![CDATA[System.Xml.XmlElement]]></description_ua>
         <param name="Виробник">Gordon</param>
         <param name="Витрата палива">G30 (бутан) — 946 г/год, G31 (пропан) — 929 г/год</param>
         <param name="Габаритні розміри">71 × 71 × 92,5 см</param>
@@ -1276,16 +1201,15 @@
         <price>2278</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
-        <picture>https://images.prom.ua/7867160265_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061422_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061423_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061424_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061425_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061427_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061428_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061430_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061432_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
-        <picture>https://images.prom.ua/7835061434_gazovyj-infrakrasnyj-obogrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7959644817_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061423_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061424_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061425_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061427_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061428_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061430_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061432_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
+        <picture>https://images.prom.ua/7835061434_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11311</article>
         <stock_quantity>25</stock_quantity>
@@ -2530,14 +2454,14 @@
         <price>6084</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7707480148_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459841_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459842_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459838_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459836_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459837_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459840_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7707459839_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7959396326_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459841_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459842_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459838_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459836_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459837_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459840_avtonomka-dizelnaya-9.jpg</picture>
+        <picture>https://images.prom.ua/7707459839_avtonomka-dizelnaya-9.jpg</picture>
         <vendor>DRIVOR</vendor>
         <article>G1427</article>
         <stock_quantity>50</stock_quantity>
@@ -2545,32 +2469,24 @@
         <name_ua>Автономний дизельний обігрівач DRIVOR 9 кВт 12/24 В</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1427) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Дизельная автономка-обогреватель (тип Webasto) DRIVOR 9 кВт 12/24 В для автомобиля и помещений WEBASTO (вебасто)</strong></h2>
-
 <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥 МОЩНОЕ ТЕПЛО &mdash; ДИСТАНЦИОННОЕ УПРАВЛЕНИЕ&nbsp;&mdash; МОБИЛЬНЫЙ ФОРМАТ! 🔥</strong></p>
-
 <p data-end="353" data-start="163"><strong data-end="218" data-start="202">DRIVOR G1427</strong> &ndash; мощный переносной дизельный обогреватель, предназначенный для быстрого и эффективного обогрева различных моделей транспортных средств, гаражей, мастерских и других помещений.&nbsp;Обогреватель имеет мощность <strong>9&nbsp;кВт</strong>, работает на <strong data-end="464" data-start="443">дизельном топливе</strong> и рассчитан на обогрев площади <strong data-end="510" data-start="498">20&ndash;50 м2</strong>.&nbsp;</p>
-
-<p data-end="353" data-start="163" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_14_47.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="353" data-start="163" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_14_47.png" height="500" loading="lazy" src=" width="500"/></p>
 <p data-end="783" data-start="604"><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Применение:</span></strong></span></p>
-
-<p data-end="3351" data-start="3144">🚗 Легковые автомобили<br data-end="3168" data-start="3165" />
-🚛 Грузовые автомобили<br data-end="3193" data-start="3190" />
-🚐 Микроавтобусы<br data-end="3212" data-start="3209" />
-🚜 Спецтехника<br data-end="3229" data-start="3226" />
-🔧 Гаражи и мастерской<br data-end="3254" data-start="3251" />
-🏭 Сложи и производственные помещения<br data-end="3290" data-start="3287" />
-🏗️ Строительные объекты<br data-end="3315" data-start="3312" />
+<p data-end="3351" data-start="3144">🚗 Легковые автомобили<br data-end="3168" data-start="3165"/>
+🚛 Грузовые автомобили<br data-end="3193" data-start="3190"/>
+🚐 Микроавтобусы<br data-end="3212" data-start="3209"/>
+🚜 Спецтехника<br data-end="3229" data-start="3226"/>
+🔧 Гаражи и мастерской<br data-end="3254" data-start="3251"/>
+🏭 Сложи и производственные помещения<br data-end="3290" data-start="3287"/>
+🏗️ Строительные объекты<br data-end="3315" data-start="3312"/>
 🏠 Помещение площадью до <strong data-end="3351" data-start="3339">20&ndash;50 м2</strong></p>
-
-<p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_15_40.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_15_40.png" height="500" loading="lazy" src=" width="500"/></p>
 <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Почему стоит выбрать&nbsp;</span></span><span style="background-color:#ffff99;">DRIVOR G1427</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1427) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) DRIVOR 9 кВт 12/24 В для автомобіля та приміщень WEBASTO (вебасто)</strong></h2> <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥 <span style="background-color:#dddddd;">ПОТУЖНЕ ТЕПЛО &mdash; ДИСТАНЦІЙНЕ КЕРУВАННЯ &mdash; МОБІЛЬНИЙ ФОРМАТ!</span> 🔥</strong></p> <p data-end="353" data-start="163"><strong data-end="218" data-start="202">DRIVOR G1427</strong> &mdash; потужний переносний дизельний обігрівач, призначений для швидкого та ефективного обігріву різних моделей транспортних засобів, гаражів, майстерень та інших приміщень.&nbsp;Обігрівач має потужність <strong>9</strong>&nbsp;<strong>кВт</strong>, працює на <strong data-end="464" data-start="443">дизельному паливі</strong> та розрахований на обігрів площі <strong data-end="510" data-start="498">20&ndash;50 м&sup2;</strong>.&nbsp;</p> <p data-end="353" data-start="163" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_14_47.png" height="500" loading="lazy" src=" width="500" /></p> <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Застосування:</span></strong></span></h3> <p data-end="3351" data-start="3144">🚗 Легкові автомобілі<br data-end="3168" data-start="3165" /> 🚛 Вантажні автомобілі<br data-end="3193" data-start="3190" /> 🚐 Мікроавтобуси<br data-end="3212" data-start="3209" /> 🚜 Спецтехніка<br data-end="3229" data-start="3226" /> 🔧 Гаражі та майстерні<br data-end="3254" data-start="3251" /> 🏭 Склади та виробничі приміщення<br data-end="3290" data-start="3287" /> 🏗️ Будівельні об&#39;єкти<br data-end="3315" data-start="3312" /> 🏠 Приміщення площею до <strong data-end="3351" data-start="3339">20&ndash;50 м&sup2;</strong></p> <p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_15_40.png" height="500" loading="lazy" src=" width="500" /></p> <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Чому варто обрати&nbsp;</span></span><span style="background-color:#ffff99;"><span style="font-size:18px;">DRIVOR G</span>1427</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) DRIVOR 9 кВт 12/24 В для автомобіля та приміщень WEBASTO (вебасто)</strong></h2> <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥 <span style="background-color:#dddddd;">ПОТУЖНЕ ТЕПЛО &mdash; ДИСТАНЦІЙНЕ КЕРУВАННЯ &mdash; МОБІЛЬНИЙ ФОРМАТ!</span> 🔥</strong></p> <p data-end="353" data-start="163"><strong data-end="218" data-start="202">DRIVOR G1427</strong> &mdash; потужний переносний дизельний обігрівач, призначений для швидкого та ефективного обігріву різних моделей транспортних засобів, гаражів, майстерень та інших приміщень.&nbsp;Обігрівач має потужність <strong>9</strong>&nbsp;<strong>кВт</strong>, працює на <strong data-end="464" data-start="443">дизельному паливі</strong> та розрахований на обігрів площі <strong data-end="510" data-start="498">20&ndash;50 м&sup2;</strong>.&nbsp;</p> <p data-end="353" data-start="163" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_14_47.png" height="500" loading="lazy" src=" width="500"/></p> <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Застосування:</span></strong></span></h3> <p data-end="3351" data-start="3144">🚗 Легкові автомобілі<br data-end="3168" data-start="3165"/> 🚛 Вантажні автомобілі<br data-end="3193" data-start="3190"/> 🚐 Мікроавтобуси<br data-end="3212" data-start="3209"/> 🚜 Спецтехніка<br data-end="3229" data-start="3226"/> 🔧 Гаражі та майстерні<br data-end="3254" data-start="3251"/> 🏭 Склади та виробничі приміщення<br data-end="3290" data-start="3287"/> 🏗️ Будівельні об&#39;єкти<br data-end="3315" data-start="3312"/> 🏠 Приміщення площею до <strong data-end="3351" data-start="3339">20&ndash;50 м&sup2;</strong></p> <p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._11_15_40.png" height="500" loading="lazy" src=" width="500"/></p> <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Чому варто обрати&nbsp;</span></span><span style="background-color:#ffff99;"><span style="font-size:18px;">DRIVOR G</span>1427</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p> <ul> </ul></div>]]></description_ua>
         <param name="Бренд">DRIVOR</param>
         <param name="Вага">8,8 кг</param>
         <param name="Версія">Bluetooth</param>
@@ -2591,15 +2507,15 @@
         <price>7410</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7706277548_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112276_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112274_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112277_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112275_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112272_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112273_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112278_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706112281_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7959385071_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112276_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112274_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112277_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112275_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112272_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112273_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112278_dizelnaya-avtonomka-povyshennoj.jpg</picture>
+        <picture>https://images.prom.ua/7706112281_dizelnaya-avtonomka-povyshennoj.jpg</picture>
         <vendor>CARWIN</vendor>
         <article>G1426</article>
         <stock_quantity>50</stock_quantity>
@@ -2607,32 +2523,24 @@
         <name_ua>Автономний дизельний обігрівач CARWIN 12 кВт 12/24 В з пультом ДК</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1426) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Дизельная автономка-обогреватель (тип Webasto) CARWIN 12 кВт 12/24 В с пультом ДУ для автомобиля и помещений WEBASTO</strong></h2>
-
 <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥<span style="background-color:#dddddd;"> МОЩНОЕ ТЕПЛО - КОМПАКТНЫЙ ФОРМАТ - УДОБНОЕ УПРАВЛЕНИЕ! </span>🔥</strong></p>
-
 <p data-end="361" data-start="170">Встречайте <strong data-end="198" data-start="182">CARWIN G1426</strong> &ndash; мощный переносной дизельный обогреватель, предназначенный для быстрого и эффективного обогрева транспортных средств, гаражей, мастерских, складов и других помещений.&nbsp;Обогреватель имеет <strong data-end="432" data-start="411">мощность 12 кВт</strong>, обеспечивающей интенсивную подачу теплого воздуха.&nbsp;Работает на <strong data-end="719" data-start="698">дизельном топливе</strong>, имеет низкое энергопотребление <strong data-end="761" data-start="749">15&ndash;90 Вт</strong>, дистанционное управление и компактную переносную конструкцию.&nbsp;</p>
-
-<p data-end="361" data-start="170" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_33_26.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="361" data-start="170" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_33_26.png" height="500" loading="lazy" src=" width="500"/></p>
 <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Применение:</span></strong></span></h3>
-
-<p data-end="3351" data-start="3144">🚗 Легковые автомобили<br data-end="3168" data-start="3165" />
-🚛 Грузовые автомобили<br data-end="3193" data-start="3190" />
-🚐 Микроавтобусы<br data-end="3212" data-start="3209" />
-🚜 Спецтехника<br data-end="3229" data-start="3226" />
-🔧 Гаражи и мастерской<br data-end="3254" data-start="3251" />
-🏭 Сложи и производственные помещения<br data-end="3290" data-start="3287" />
-🏗️ Строительные объекты<br data-end="3315" data-start="3312" />
+<p data-end="3351" data-start="3144">🚗 Легковые автомобили<br data-end="3168" data-start="3165"/>
+🚛 Грузовые автомобили<br data-end="3193" data-start="3190"/>
+🚐 Микроавтобусы<br data-end="3212" data-start="3209"/>
+🚜 Спецтехника<br data-end="3229" data-start="3226"/>
+🔧 Гаражи и мастерской<br data-end="3254" data-start="3251"/>
+🏭 Сложи и производственные помещения<br data-end="3290" data-start="3287"/>
+🏗️ Строительные объекты<br data-end="3315" data-start="3312"/>
 🏠 Помещение площадью до <strong data-end="3351" data-start="3339">20&ndash;50 м2</strong></p>
-
-<p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_39_53.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_39_53.png" height="500" loading="lazy" src=" width="500"/></p>
 <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Почему стоит выбрать&nbsp;</span></span><span style="background-color:#ffff99;">CARWIN G1426</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1426) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) CARWIN 12 кВт 12/24 В з пультом ДК для автомобіля та приміщень WEBASTO</strong></h2> <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥<span style="background-color:#dddddd;"> ПОТУЖНЕ ТЕПЛО &mdash; КОМПАКТНИЙ ФОРМАТ &mdash; ЗРУЧНЕ КЕРУВАННЯ! </span>🔥</strong></p> <p data-end="353" data-start="163">Зустрічайте <strong data-end="198" data-start="182">CARWIN G1426</strong> &mdash; потужний переносний дизельний обігрівач, призначений для швидкого та ефективного обігріву транспортних засобів, гаражів, майстерень, складів та інших приміщень.&nbsp;Обігрівач має <strong data-end="432" data-start="411">потужність 12 кВт</strong>, що забезпечує інтенсивну подачу теплого повітря.&nbsp;Працює на <strong data-end="719" data-start="698">дизельному паливі</strong>, має низьке енергоспоживання <strong data-end="761" data-start="749">15&ndash;90 Вт</strong>, дистанційне керування та компактну переносну конструкцію.&nbsp;</p> <p data-end="353" data-start="163" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_33_26.png" height="500" loading="lazy" src=" width="500" /></p> <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Застосування:</span></strong></span></h3> <p data-end="3351" data-start="3144">🚗 Легкові автомобілі<br data-end="3168" data-start="3165" /> 🚛 Вантажні автомобілі<br data-end="3193" data-start="3190" /> 🚐 Мікроавтобуси<br data-end="3212" data-start="3209" /> 🚜 Спецтехніка<br data-end="3229" data-start="3226" /> 🔧 Гаражі та майстерні<br data-end="3254" data-start="3251" /> 🏭 Склади та виробничі приміщення<br data-end="3290" data-start="3287" /> 🏗️ Будівельні об&#39;єкти<br data-end="3315" data-start="3312" /> 🏠 Приміщення площею до <strong data-end="3351" data-start="3339">20&ndash;50 м&sup2;</strong></p> <p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_39_53.png" height="500" loading="lazy" src=" width="500" /></p> <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Чому варто обрати&nbsp;</span></span><span style="background-color:#ffff99;">CARWIN G1426</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) CARWIN 12 кВт 12/24 В з пультом ДК для автомобіля та приміщень WEBASTO</strong></h2> <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥<span style="background-color:#dddddd;"> ПОТУЖНЕ ТЕПЛО &mdash; КОМПАКТНИЙ ФОРМАТ &mdash; ЗРУЧНЕ КЕРУВАННЯ! </span>🔥</strong></p> <p data-end="353" data-start="163">Зустрічайте <strong data-end="198" data-start="182">CARWIN G1426</strong> &mdash; потужний переносний дизельний обігрівач, призначений для швидкого та ефективного обігріву транспортних засобів, гаражів, майстерень, складів та інших приміщень.&nbsp;Обігрівач має <strong data-end="432" data-start="411">потужність 12 кВт</strong>, що забезпечує інтенсивну подачу теплого повітря.&nbsp;Працює на <strong data-end="719" data-start="698">дизельному паливі</strong>, має низьке енергоспоживання <strong data-end="761" data-start="749">15&ndash;90 Вт</strong>, дистанційне керування та компактну переносну конструкцію.&nbsp;</p> <p data-end="353" data-start="163" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_33_26.png" height="500" loading="lazy" src=" width="500"/></p> <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Застосування:</span></strong></span></h3> <p data-end="3351" data-start="3144">🚗 Легкові автомобілі<br data-end="3168" data-start="3165"/> 🚛 Вантажні автомобілі<br data-end="3193" data-start="3190"/> 🚐 Мікроавтобуси<br data-end="3212" data-start="3209"/> 🚜 Спецтехніка<br data-end="3229" data-start="3226"/> 🔧 Гаражі та майстерні<br data-end="3254" data-start="3251"/> 🏭 Склади та виробничі приміщення<br data-end="3290" data-start="3287"/> 🏗️ Будівельні об&#39;єкти<br data-end="3315" data-start="3312"/> 🏠 Приміщення площею до <strong data-end="3351" data-start="3339">20&ndash;50 м&sup2;</strong></p> <p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_11_sent._2026_g._21_39_53.png" height="500" loading="lazy" src=" width="500"/></p> <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Чому варто обрати&nbsp;</span></span><span style="background-color:#ffff99;">CARWIN G1426</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p> <ul> </ul></div>]]></description_ua>
         <param name="Бренд">CARWIN</param>
         <param name="Вага">7,7 кг</param>
         <param name="Витрата палива">0,1–0,2 / 0,11–0,35 л/год</param>
@@ -2819,15 +2727,15 @@
         <price>4940</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7733255648_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094222_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094220_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094215_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094216_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094217_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094223_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094219_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706094218_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7959355789_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094222_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094220_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094215_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094216_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094217_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094223_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094219_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
+        <picture>https://images.prom.ua/7706094218_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
         <vendor>CARWIN</vendor>
         <article>G1423</article>
         <stock_quantity>0</stock_quantity>
@@ -2835,29 +2743,19 @@
         <name_ua>Автономний дизельний обігрівач CARWIN 9 кВт 12/24 В з пультом ДК</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1423) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Дизельная автономка-обогреватель (тип Webasto) CARWIN 9 кВт 12/24 В с пультом ДУ для автомобиля и помещений WEBASTO</strong></h2>
-
 <p data-end="89" data-start="0" style="text-align: center;">🔥<strong data-end="86" data-start="3">&nbsp;МОЩНОЕ ТЕПЛО ТАМ, ГДЕ ОНО НЕОБХОДИМО!</strong> 🔥</p>
-
 <p data-end="328" data-start="91">Встречайте <strong data-end="112" data-start="103">G1423</strong>&nbsp;&ndash; компактный, но очень мощный дизельный обогреватель, который быстро прогревает помещение, гаражи, мастерские, склады и автомобили. Идеальный вариант для тех, кто хочет <strong data-end="324" data-start="277">много тепла при небольшом расходе топлива</strong>. 🚀</p>
-
-<p data-end="328" data-start="91" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="328" data-start="91" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p>
 <p data-end="554" data-start="355">Обогреватель работает на <strong data-end="396" data-start="375">дизельном топливе</strong> и подключается к сети <strong data-end="441" data-start="424">12 В или 24 В</strong>поэтому подходит для легковых и грузовых автомобилей, микроавтобусов, спецтехники и других транспортных средств.</p>
-
 <p data-end="810" data-start="556"><strong>Главное преимущество CARWIN G1423</strong> &mdash; возможность получать тепло независимо от работы двигателя. Устройство занимает топливо отдельно и генерирует поток теплого воздуха, что позволяет поддерживать комфортную температуру без необходимости постоянно держать двигатель включенным.</p>
-
 <p data-end="1016" data-start="812">Модель рассчитана на обогрев площади <strong data-end="860" data-start="848">20&ndash;50 м2</strong>. Переносной формат позволяет использовать обогреватель не только в автомобиле, но и в гараже, мастерской, боксе, складском или другом соответствующем помещении.</p>
-
 <p data-end="1272" data-start="1018">Управлять работой устройства можно с помощью <strong data-end="1087" data-start="1063">дистанционного пульта</strong>, что делает эксплуатацию максимально удобной. Предусмотрен <strong data-end="1173" data-start="1146">защита от перегрева</strong>, а конструкция рассчитана на работу в широком температурном диапазоне &mdash; от <strong data-end="1271" data-start="1253">&ndash;50&deg;C до +50&deg;C</strong>.</p>
-
-<p data-end="1272" data-start="1018" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._13_49_06.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="1272" data-start="1018" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._13_49_06.png" height="500" loading="lazy" src=" width="500"/></p>
 <h3><span style="font-size:18px;"><strong data-end="1290" data-start="1278"><span style="background-color:#ffff99;">Преимущества:</span></strong></span></h3>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1423) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) CARWIN 9 кВт 12/24 В з пультом ДК для автомобіля та приміщень WEBASTO</strong></h2> <p data-end="89" data-start="0" style="text-align: center;">🔥<strong data-end="86" data-start="3">&nbsp;ПОТУЖНЕ ТЕПЛО ТАМ, ДЕ ВОНО ПОТРІБНЕ!</strong> 🔥</p> <p data-end="328" data-start="91">Зустрічайте <strong data-end="112" data-start="103">G1423</strong>&nbsp;&mdash; компактний, але дуже потужний дизельний обігрівач, який швидко прогріває приміщення, гаражі, майстерні, склади та автомобілі. Ідеальний варіант для тих, хто хоче <strong data-end="324" data-start="277">багато тепла при невеликій витраті пального</strong>. 🚀</p> <p data-end="328" data-start="91" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500" /></p> <p data-end="554" data-start="355">Обігрівач працює на <strong data-end="396" data-start="375">дизельному паливі</strong> та підключається до мережі <strong data-end="441" data-start="424">12 В або 24 В</strong>, тому підходить для легкових і вантажних автомобілів, мікроавтобусів, спецтехніки та інших транспортних засобів.</p> <p data-end="810" data-start="556"><strong>Головна перевага CARWIN G1423</strong> &mdash; можливість отримувати тепло незалежно від роботи двигуна. Пристрій забирає паливо окремо та генерує потік теплого повітря, що дозволяє підтримувати комфортну температуру без необхідності постійно тримати двигун увімкненим.</p> <p data-end="1016" data-start="812">Модель розрахована на обігрів площі <strong data-end="860" data-start="848">20&ndash;50 м&sup2;</strong>. Переносний формат дозволяє використовувати обігрівач не лише в автомобілі, а й у гаражі, майстерні, боксі, складському або іншому відповідному приміщенні.</p> <p data-end="1272" data-start="1018">Керувати роботою пристрою можна за допомогою <strong data-end="1087" data-start="1063">дистанційного пульта</strong>, що робить експлуатацію максимально зручною. Передбачений <strong data-end="1173" data-start="1146">захист від перегрівання</strong>, а конструкція розрахована на роботу в широкому температурному діапазоні &mdash; від <strong data-end="1271" data-start="1253">&ndash;50&deg;C до +50&deg;C</strong>.</p> <p data-end="1272" data-start="1018" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._13_49_06.png" height="500" loading="lazy" src=" width="500" /></p> <h3><span style="font-size:18px;"><strong data-end="1290" data-start="1278"><span style="background-color:#ffff99;">Переваги:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) CARWIN 9 кВт 12/24 В з пультом ДК для автомобіля та приміщень WEBASTO</strong></h2> <p data-end="89" data-start="0" style="text-align: center;">🔥<strong data-end="86" data-start="3">&nbsp;ПОТУЖНЕ ТЕПЛО ТАМ, ДЕ ВОНО ПОТРІБНЕ!</strong> 🔥</p> <p data-end="328" data-start="91">Зустрічайте <strong data-end="112" data-start="103">G1423</strong>&nbsp;&mdash; компактний, але дуже потужний дизельний обігрівач, який швидко прогріває приміщення, гаражі, майстерні, склади та автомобілі. Ідеальний варіант для тих, хто хоче <strong data-end="324" data-start="277">багато тепла при невеликій витраті пального</strong>. 🚀</p> <p data-end="328" data-start="91" style="text-align: center;"><img alt="" height="500" loading="lazy" src=" width="500"/></p> <p data-end="554" data-start="355">Обігрівач працює на <strong data-end="396" data-start="375">дизельному паливі</strong> та підключається до мережі <strong data-end="441" data-start="424">12 В або 24 В</strong>, тому підходить для легкових і вантажних автомобілів, мікроавтобусів, спецтехніки та інших транспортних засобів.</p> <p data-end="810" data-start="556"><strong>Головна перевага CARWIN G1423</strong> &mdash; можливість отримувати тепло незалежно від роботи двигуна. Пристрій забирає паливо окремо та генерує потік теплого повітря, що дозволяє підтримувати комфортну температуру без необхідності постійно тримати двигун увімкненим.</p> <p data-end="1016" data-start="812">Модель розрахована на обігрів площі <strong data-end="860" data-start="848">20&ndash;50 м&sup2;</strong>. Переносний формат дозволяє використовувати обігрівач не лише в автомобілі, а й у гаражі, майстерні, боксі, складському або іншому відповідному приміщенні.</p> <p data-end="1272" data-start="1018">Керувати роботою пристрою можна за допомогою <strong data-end="1087" data-start="1063">дистанційного пульта</strong>, що робить експлуатацію максимально зручною. Передбачений <strong data-end="1173" data-start="1146">захист від перегрівання</strong>, а конструкція розрахована на роботу в широкому температурному діапазоні &mdash; від <strong data-end="1271" data-start="1253">&ndash;50&deg;C до +50&deg;C</strong>.</p> <p data-end="1272" data-start="1018" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._13_49_06.png" height="500" loading="lazy" src=" width="500"/></p> <h3><span style="font-size:18px;"><strong data-end="1290" data-start="1278"><span style="background-color:#ffff99;">Переваги:</span></strong></span></h3> <ul> </ul></div>]]></description_ua>
         <param name="Бренд">CARWIN</param>
         <param name="Вага">5,1 кг</param>
         <param name="Витрата палива">0,11–0,35 л/год</param>
@@ -2883,53 +2781,42 @@
         <price>6110</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
-        <picture>https://images.prom.ua/7706276600_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106304_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106303_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106299_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106298_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106301_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106305_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106300_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106306_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
-        <picture>https://images.prom.ua/7706106302_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
+        <picture>https://images.prom.ua/7959378833_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106303_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106299_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106298_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106301_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106305_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106300_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106306_avtonomnyj-otopitel-na.jpg</picture>
+        <picture>https://images.prom.ua/7706106302_avtonomnyj-otopitel-na.jpg</picture>
         <vendor>DRIVOR</vendor>
         <article>G1425</article>
-        <stock_quantity>37</stock_quantity>
+        <stock_quantity>29</stock_quantity>
         <name>Автономный дизельный обогреватель DRIVOR 9 кВт 12/24 В с пультом ДУ</name>
         <name_ua>Автономний дизельний обігрівач DRIVOR 9 кВт 12/24 В з пультом ДК</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1425) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
 <h2 style="text-align: center;"><strong>Дизельная автономка-обогреватель (тип Webasto) DRIVOR 9 кВт 12/24 В с пультом ДУ для автомобиля и помещений WEBASTO</strong></h2>
-
 <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥 <span style="background-color:#dddddd;">МАКСИМУМ ТЕПЛА &mdash; МИНИМУМ ЗАТРАТ! </span>🔥</strong></p>
-
 <p data-end="353" data-start="163">Встречайте <strong data-end="191" data-start="175">DRIVOR G1425</strong> &ndash; мощный переносной дизельный воздушный обогреватель, созданный для быстрого и эффективного обогрева транспортных средств, гаражей, мастерских и других помещений.</p>
-
 <p data-end="602" data-start="355">Благодаря мощности <strong data-end="387" data-start="374">до 9 кВт</strong> обогреватель обеспечивает интенсивный поток теплого воздуха и рассчитан на обогрев площади <strong data-end="488" data-start="476">20&ndash;50 м2</strong>. Компактный корпус с удобной ручкой позволяет легко перемещать устройство и использовать его в разных местах.</p>
-
 <p data-end="783" data-start="604">Обогреватель работает на <strong data-end="645" data-start="624">дизельном топливе</strong>, имеет <strong data-end="676" data-start="651">дистанционное управление</strong>, <strong data-end="701" data-start="678">простая установка</strong> и <strong data-end="720" data-start="705">тихую работу</strong>, что делает его практичным решением для холодного времени года. 🚀</p>
-
-<p data-end="783" data-start="604" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_33_38.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="783" data-start="604" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_33_38.png" height="500" loading="lazy" src=" width="500"/></p>
 <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Применение:</span></strong></span></h3>
-
-<p data-end="3351" data-start="3144">🚗 Легковые автомобили<br data-end="3168" data-start="3165" />
-🚛 Грузовые автомобили<br data-end="3193" data-start="3190" />
-🚐 Микроавтобусы<br data-end="3212" data-start="3209" />
-🚜 Спецтехника<br data-end="3229" data-start="3226" />
-🔧 Гаражи и мастерской<br data-end="3254" data-start="3251" />
-🏭 Сложи и производственные помещения<br data-end="3290" data-start="3287" />
-🏗️ Строительные объекты<br data-end="3315" data-start="3312" />
+<p data-end="3351" data-start="3144">🚗 Легковые автомобили<br data-end="3168" data-start="3165"/>
+🚛 Грузовые автомобили<br data-end="3193" data-start="3190"/>
+🚐 Микроавтобусы<br data-end="3212" data-start="3209"/>
+🚜 Спецтехника<br data-end="3229" data-start="3226"/>
+🔧 Гаражи и мастерской<br data-end="3254" data-start="3251"/>
+🏭 Сложи и производственные помещения<br data-end="3290" data-start="3287"/>
+🏗️ Строительные объекты<br data-end="3315" data-start="3312"/>
 🏠 Помещение площадью до <strong data-end="3351" data-start="3339">20&ndash;50 м2</strong></p>
-
-<p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_34_37.png" height="500" loading="lazy" src=" width="500" /></p>
-
+<p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_34_37.png" height="500" loading="lazy" src=" width="500"/></p>
 <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Почему стоит выбрать&nbsp;</span></span><span style="background-color:#ffff99;">DRIVOR G1425</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p>
-
 <ul>
-	</ul></div>]]></description>
+</ul></div>]]></description>
         <description_ua><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основні переваги та особливості моделі:</strong> Оригінальна продукція європейської якості (арт. G1425) з офіційною перевіркою комплектації перед відправкою. Продумана конструкція та надійні матеріали забезпечують тривалий термін експлуатації.</p></div>
-<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) DRIVOR 9 кВт 12/24 В з пультом ДК для автомобіля та приміщень WEBASTO</strong></h2> <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥 <span style="background-color:#dddddd;">МАКСИМУМ ТЕПЛА &mdash; МІНІМУМ ВИТРАТ!</span> 🔥</strong></p> <p data-end="353" data-start="163">Зустрічайте <strong data-end="191" data-start="175">DRIVOR G1425</strong> &mdash; потужний переносний дизельний повітряний нагрівач, створений для швидкого та ефективного обігріву транспортних засобів, гаражів, майстерень та інших приміщень.</p> <p data-end="602" data-start="355">Завдяки потужності <strong data-end="387" data-start="374">до 9 кВт</strong> обігрівач забезпечує інтенсивний потік теплого повітря та розрахований на обігрів площі <strong data-end="488" data-start="476">20&ndash;50 м&sup2;</strong>. Компактний корпус із зручною ручкою дозволяє легко переміщувати пристрій і використовувати його в різних місцях.</p> <p data-end="783" data-start="604">Обігрівач працює на <strong data-end="645" data-start="624">дизельному паливі</strong>, має <strong data-end="676" data-start="651">дистанційне керування</strong>, <strong data-end="701" data-start="678">просте встановлення</strong> та <strong data-end="720" data-start="705">тиху роботу</strong>, що робить його практичним рішенням для холодної пори року. 🚀</p> <p data-end="783" data-start="604" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_33_38.png" height="500" loading="lazy" src=" width="500" /></p> <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Застосування:</span></strong></span></h3> <p data-end="3351" data-start="3144">🚗 Легкові автомобілі<br data-end="3168" data-start="3165" /> 🚛 Вантажні автомобілі<br data-end="3193" data-start="3190" /> 🚐 Мікроавтобуси<br data-end="3212" data-start="3209" /> 🚜 Спецтехніка<br data-end="3229" data-start="3226" /> 🔧 Гаражі та майстерні<br data-end="3254" data-start="3251" /> 🏭 Склади та виробничі приміщення<br data-end="3290" data-start="3287" /> 🏗️ Будівельні об&#39;єкти<br data-end="3315" data-start="3312" /> 🏠 Приміщення площею до <strong data-end="3351" data-start="3339">20&ndash;50 м&sup2;</strong></p> <p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_34_37.png" height="500" loading="lazy" src=" width="500" /></p> <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Чому варто обрати&nbsp;</span></span><span style="background-color:#ffff99;">DRIVOR G1425</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p> <ul> </ul></div>]]></description_ua>
+<h2 style="text-align: center;"><strong>Дизельна автономка-обігрівач (тип Webasto) DRIVOR 9 кВт 12/24 В з пультом ДК для автомобіля та приміщень WEBASTO</strong></h2> <p data-end="89" data-start="0" style="text-align: center;"><strong>🔥 <span style="background-color:#dddddd;">МАКСИМУМ ТЕПЛА &mdash; МІНІМУМ ВИТРАТ!</span> 🔥</strong></p> <p data-end="353" data-start="163">Зустрічайте <strong data-end="191" data-start="175">DRIVOR G1425</strong> &mdash; потужний переносний дизельний повітряний нагрівач, створений для швидкого та ефективного обігріву транспортних засобів, гаражів, майстерень та інших приміщень.</p> <p data-end="602" data-start="355">Завдяки потужності <strong data-end="387" data-start="374">до 9 кВт</strong> обігрівач забезпечує інтенсивний потік теплого повітря та розрахований на обігрів площі <strong data-end="488" data-start="476">20&ndash;50 м&sup2;</strong>. Компактний корпус із зручною ручкою дозволяє легко переміщувати пристрій і використовувати його в різних місцях.</p> <p data-end="783" data-start="604">Обігрівач працює на <strong data-end="645" data-start="624">дизельному паливі</strong>, має <strong data-end="676" data-start="651">дистанційне керування</strong>, <strong data-end="701" data-start="678">просте встановлення</strong> та <strong data-end="720" data-start="705">тиху роботу</strong>, що робить його практичним рішенням для холодної пори року. 🚀</p> <p data-end="783" data-start="604" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_33_38.png" height="500" loading="lazy" src=" width="500"/></p> <h3><span style="font-size:18px;"><strong data-end="3142" data-start="3125"><span style="background-color:#ffff99;">Застосування:</span></strong></span></h3> <p data-end="3351" data-start="3144">🚗 Легкові автомобілі<br data-end="3168" data-start="3165"/> 🚛 Вантажні автомобілі<br data-end="3193" data-start="3190"/> 🚐 Мікроавтобуси<br data-end="3212" data-start="3209"/> 🚜 Спецтехніка<br data-end="3229" data-start="3226"/> 🔧 Гаражі та майстерні<br data-end="3254" data-start="3251"/> 🏭 Склади та виробничі приміщення<br data-end="3290" data-start="3287"/> 🏗️ Будівельні об&#39;єкти<br data-end="3315" data-start="3312"/> 🏠 Приміщення площею до <strong data-end="3351" data-start="3339">20&ndash;50 м&sup2;</strong></p> <p data-end="3351" data-start="3144" style="text-align: center;"><img alt="chatgpt_image_12_sent._2026_g._12_34_37.png" height="500" loading="lazy" src=" width="500"/></p> <p><strong>💥 <span style="font-size:18px;"><span style="background-color:#ffff99;">Чому варто обрати&nbsp;</span></span><span style="background-color:#ffff99;">DRIVOR G1425</span><span style="font-size:18px;"><span style="background-color:#ffff99;">?</span></span></strong></p> <ul> </ul></div>]]></description_ua>
         <param name="Бренд">DRIVOR</param>
         <param name="Вага">8,1 кг</param>
         <param name="Витрата палива">0,1–0,2 / 0,11–0,35 л/год</param>
