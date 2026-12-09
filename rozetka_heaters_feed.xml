@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 20:32">
+<yml_catalog date="2026-12-09 21:05">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1828,17 +1828,12 @@
 <p><strong>Рахунок-фактура або квитанція</strong></p>
 </li>
 </ul>]]></description_ua>
-        <param name="Тип товару">Теплова гармата</param>
-        <param name="Тип живлення">Мережа</param>
-        <param name="Живлення">230 В / 50 Гц</param>
-        <param name="Потужність, Вт">30000</param>
-        <param name="Об’єм / ємність (л)">19.0</param>
-        <param name="Тип обігрівача">Дизельний</param>
-        <param name="Продуктивність">595 м. куб./год</param>
-        <param name="Наявність терморегулятора">Так</param>
-        <param name="Розміри">890х400х470 мм</param>
-        <param name="Вага">22 кг</param>
-        <param name="Комплектація">Дизельний обігрівач Kraft&amp;Dele KD11710 (30 кВт) Рама з колесами Інструкція з експлуатації (польською мовою) Оригінальна упаковка Рахунок-фактура або квитанція</param>
+        <param name="Бренд">Kraft&amp;Dele</param>
+        <param name="Модель">KD11710</param>
+        <param name="Тип палива">Дизель</param>
+        <param name="Теплова потужність">30 кВт</param>
+        <param name="Термостат">Так</param>
+        <param name="Напруга живлення">230 В</param>
       </offer>
       <offer id="3251366596" available="false">
         <price>4165</price>
