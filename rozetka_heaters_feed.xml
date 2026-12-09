@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 18:05">
+<yml_catalog date="2026-12-09 18:42">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -540,7 +540,7 @@
         <param name="Пропан">715 г/год</param>
       </offer>
       <offer id="3236163638" available="true">
-        <price>5096</price>
+        <price>3965</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
         <picture>https://images.prom.ua/7959399069_portativnyj-keramicheskij-gazovyj.jpg</picture>
@@ -678,7 +678,7 @@
         <param name="Ширина">33 см</param>
       </offer>
       <offer id="3216588103" available="true">
-        <price>10075</price>
+        <price>8970</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7959652261_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
@@ -2559,7 +2559,7 @@
         <param name="Тип пристрою">переносний дизельний повітряний обігрівач</param>
       </offer>
       <offer id="3235530030" available="false">
-        <price>17683</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7794809535_dizelnaya-teplovaya-pushka.jpg</picture>
