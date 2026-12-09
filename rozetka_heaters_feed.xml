@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 17:05">
+<yml_catalog date="2026-12-09 17:33">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -160,7 +160,7 @@
         <param name="Тип палива">пропан-бутан</param>
         <param name="Тиск газу">0,7 бар</param>
       </offer>
-      <offer id="3216514929" available="false">
+      <offer id="3216514929" available="true">
         <price>13377</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -175,7 +175,7 @@
         <picture>https://images.prom.ua/7754305561_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1534</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1534 Серебристый 13 кВт 227 см</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1534 Сріблястий 13 кВт 227 см</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1534) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -693,7 +693,7 @@
         <picture>https://images.prom.ua/7754450679_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1537</article>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>17</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1537 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1537 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1537) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -725,7 +725,7 @@
         <param name="Тип живлення">газ пропан / бутан або їх суміші</param>
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
-      <offer id="3214899720" available="false">
+      <offer id="3214899720" available="true">
         <price>13325</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -741,7 +741,7 @@
         <picture>https://images.prom.ua/7750978017_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1536</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>20</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1536 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1536 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1536) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -964,7 +964,7 @@
         <param name="Тип встановлення">Підлоговий;Настінний</param>
         <param name="Особливості">Ручка для перенесення</param>
       </offer>
-      <offer id="3214973258" available="false">
+      <offer id="3214973258" available="true">
         <price>11687</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -980,7 +980,7 @@
         <picture>https://images.prom.ua/7751137289_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1184</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>30</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1184 5–12,5 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1184 5–12,5 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1184) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -1132,7 +1132,7 @@
         <param name="Напруга">220–240 В</param>
         <param name="Максимальне споживання газу">1,09 кг/год</param>
       </offer>
-      <offer id="3217698745" available="false">
+      <offer id="3217698745" available="true">
         <price>18460</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -1148,7 +1148,7 @@
         <picture>https://images.prom.ua/7756671606_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1542</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1542 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1542 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1542) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -1437,7 +1437,7 @@
         <param name="Категорія газу">I3B/P</param>
         <param name="Робочий тиск газу">37 мбар</param>
       </offer>
-      <offer id="3216543558" available="false">
+      <offer id="3216543558" available="true">
         <price>13455</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -1453,7 +1453,7 @@
         <picture>https://images.prom.ua/7754369388_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1535</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1535 Черный 13 кВт 227 см</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1535 Чорний 13 кВт 227 см</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1535) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
