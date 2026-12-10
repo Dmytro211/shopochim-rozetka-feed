@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 13:31">
+<yml_catalog date="2026-12-10 14:00">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1148,7 +1148,7 @@
         <picture>https://images.prom.ua/7756671606_terrasnyj-ulichnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1542</article>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1542 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1542 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1542) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
