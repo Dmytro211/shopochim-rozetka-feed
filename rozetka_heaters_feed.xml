@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 21:05">
+<yml_catalog date="2026-12-10 11:13">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1600,7 +1600,7 @@
         <param name="Розміри">В 10.6хШ 7.20хД 62.3 см</param>
       </offer>
       <offer id="3251366586" available="false">
-        <price>14173</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7863641320_dizelnaya-teplovaya-pushka.jpg</picture>
@@ -2554,7 +2554,7 @@
         <param name="Тип пристрою">переносний дизельний повітряний обігрівач</param>
       </offer>
       <offer id="3235530030" available="false">
-        <price>5652</price>
+        <price>17683</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7794809535_dizelnaya-teplovaya-pushka.jpg</picture>
@@ -2707,12 +2707,16 @@
 <li>оригінальна упаковка.</li>
 </ul>
 <p><strong>KRAFT&DELE KD11712</strong> &mdash; потужний мобільний дизельний обігрівач із термостатом для швидкого нагрівання великих добре вентильованих робочих просторів.</p>]]></description_ua>
-        <param name="Бренд">Kraft&amp;Dele</param>
-        <param name="Модель">KD11712</param>
-        <param name="Тип палива">Дизель</param>
-        <param name="Теплова потужність">60 кВт</param>
-        <param name="Термостат">Так</param>
-        <param name="Напруга живлення">230 В</param>
+        <param name="Тип товару">Обігрівач</param>
+        <param name="Потужність, Вт">60</param>
+        <param name="Тип обігрівача">Дизельний</param>
+        <param name="Наявність таймера">Так</param>
+        <param name="Наявність терморегулятора">Так</param>
+        <param name="Тип встановлення">Підлоговий</param>
+        <param name="Розміри">1045 x 465 x 570 мм</param>
+        <param name="Вага">27кг</param>
+        <param name="Комплектація">РК-обігрівач KD11712 потужністю 60 кВт Оригінальна упаковка Інструкція польською мовою</param>
+        <param name="Тип">дизельний обігрівач</param>
       </offer>
       <offer id="3194636507" available="false">
         <price>4940</price>
