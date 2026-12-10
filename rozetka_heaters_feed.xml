@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 17:37">
+<yml_catalog date="2026-12-10 17:59">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -175,7 +175,7 @@
         <picture>https://images.prom.ua/7754305561_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1534</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1534 Серебристый 13 кВт 227 см</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1534 Сріблястий 13 кВт 227 см</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1534) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
