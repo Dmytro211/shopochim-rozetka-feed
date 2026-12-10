@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 14:59">
+<yml_catalog date="2026-12-10 15:32">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -741,7 +741,7 @@
         <picture>https://drop-primaveo.com.ua/content/images/43/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-terasy-balkona-sadu-restoranu-chornyi-37270775715374_+af6dfd9304.png</picture>
         <vendor>Gordon</vendor>
         <article>G1536</article>
-        <stock_quantity>20</stock_quantity>
+        <stock_quantity>19</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1536 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1536 Чорний 13 кВт</name_ua>
         <description><![CDATA[System.Xml.XmlElement]]></description>
