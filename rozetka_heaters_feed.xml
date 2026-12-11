@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 20:02">
+<yml_catalog date="2026-12-11 08:46">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1528,7 +1528,7 @@
         <param name="Розміри">В 10.6хШ 7.20хД 62.3 см</param>
       </offer>
       <offer id="3251366586" available="false">
-        <price>14173</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7863641320_dizelnaya-teplovaya-pushka.jpg</picture>
