@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-12 18:44">
+<yml_catalog date="2026-12-12 19:15">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1756,17 +1756,12 @@
 <p><strong>Рахунок-фактура або квитанція</strong></p>
 </li>
 </ul>]]></description_ua>
-        <param name="Тип товару">Теплова гармата</param>
-        <param name="Тип живлення">Мережа</param>
-        <param name="Живлення">230 В / 50 Гц</param>
-        <param name="Потужність, Вт">30000</param>
-        <param name="Об’єм / ємність (л)">19.0</param>
-        <param name="Тип обігрівача">Дизельний</param>
-        <param name="Продуктивність">595 м. куб./год</param>
-        <param name="Наявність терморегулятора">Так</param>
-        <param name="Розміри">890х400х470 мм</param>
-        <param name="Вага">22 кг</param>
-        <param name="Комплектація">Дизельний обігрівач Kraft&amp;Dele KD11710 (30 кВт) Рама з колесами Інструкція з експлуатації (польською мовою) Оригінальна упаковка Рахунок-фактура або квитанція</param>
+        <param name="Бренд">Kraft&amp;Dele</param>
+        <param name="Модель">KD11710</param>
+        <param name="Тип палива">Дизель</param>
+        <param name="Теплова потужність">30 кВт</param>
+        <param name="Термостат">Так</param>
+        <param name="Напруга живлення">230 В</param>
       </offer>
       <offer id="3251366596" available="false">
         <price>4165</price>
@@ -2487,7 +2482,7 @@
         <param name="Тип пристрою">переносний дизельний повітряний обігрівач</param>
       </offer>
       <offer id="3235530030" available="false">
-        <price>17683</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7794809535_dizelnaya-teplovaya-pushka.jpg</picture>
@@ -2640,16 +2635,12 @@
 <li>оригінальна упаковка.</li>
 </ul>
 <p><strong>KRAFT&DELE KD11712</strong> &mdash; потужний мобільний дизельний обігрівач із термостатом для швидкого нагрівання великих добре вентильованих робочих просторів.</p>]]></description_ua>
-        <param name="Тип товару">Обігрівач</param>
-        <param name="Потужність, Вт">60</param>
-        <param name="Тип обігрівача">Дизельний</param>
-        <param name="Наявність таймера">Так</param>
-        <param name="Наявність терморегулятора">Так</param>
-        <param name="Тип встановлення">Підлоговий</param>
-        <param name="Розміри">1045 x 465 x 570 мм</param>
-        <param name="Вага">27кг</param>
-        <param name="Комплектація">РК-обігрівач KD11712 потужністю 60 кВт Оригінальна упаковка Інструкція польською мовою</param>
-        <param name="Тип">дизельний обігрівач</param>
+        <param name="Бренд">Kraft&amp;Dele</param>
+        <param name="Модель">KD11712</param>
+        <param name="Тип палива">Дизель</param>
+        <param name="Теплова потужність">60 кВт</param>
+        <param name="Термостат">Так</param>
+        <param name="Напруга живлення">230 В</param>
       </offer>
       <offer id="3194636507" available="false">
         <price>4940</price>
