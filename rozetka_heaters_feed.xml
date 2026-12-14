@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-13 21:10">
+<yml_catalog date="2026-12-14 11:49">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -18,7 +18,7 @@
     </categories>
     <offers>
       <offer id="3236126435" available="false">
-        <price>4147</price>
+        <price>3849</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
         <picture>https://images.prom.ua/7796075983_mobilnyj-gazovyj-infrakrasnyj.jpg</picture>
@@ -117,7 +117,7 @@
         <param name="Особливості">Ручка для перенесення</param>
       </offer>
       <offer id="3172025312" available="true">
-        <price>5525</price>
+        <price>4990</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7660312848_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
@@ -155,7 +155,7 @@
         <param name="Тиск газу">0,7 бар</param>
       </offer>
       <offer id="3216514929" available="true">
-        <price>13377</price>
+        <price>12350</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7754305545_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
@@ -213,7 +213,7 @@
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
       <offer id="3214986804" available="true">
-        <price>18590</price>
+        <price>17700</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7959664496_professionalnyj-terrasnyj-gazovyj.jpg</picture>
@@ -260,7 +260,7 @@
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
       <offer id="3217627478" available="false">
-        <price>17745</price>
+        <price>16990</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7756497698_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
@@ -429,7 +429,7 @@
         <param name="Кількість рівнів газового нагріву">3</param>
       </offer>
       <offer id="3217603627" available="false">
-        <price>12064</price>
+        <price>11200</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7756438971_terrasnyj-ulichnyj-gazovyj.jpg</picture>
@@ -488,7 +488,7 @@
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
       <offer id="3214939358" available="true">
-        <price>8970</price>
+        <price>8750</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7959649287_terrasnyj-gazovyj-obogrevatel.jpg</picture>
@@ -533,8 +533,8 @@
         <param name="Потужність">13000 Вт</param>
         <param name="Пропан">715 г/год</param>
       </offer>
-      <offer id="3236163638" available="true">
-        <price>3965</price>
+      <offer id="3236163638" available="false">
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
         <picture>https://images.prom.ua/7959399069_portativnyj-keramicheskij-gazovyj.jpg</picture>
@@ -548,7 +548,7 @@
         <picture>https://images.prom.ua/7796171706_portativnyj-keramicheskij-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1558</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Газовый инфракрасный обогреватель Gordon G1558 3,8 кВт со шлангом и редуктором</name>
         <name_ua>Газовий інфрачервоний обігрівач Gordon G1558 3,8 кВт зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="background-color:#eef6ff; border-radius:4px; margin-bottom:12px; margin-left:0; margin-right:0; margin-top:12px; padding:10px 14px">
@@ -610,7 +610,7 @@
         <param name="Транспортувальні коліщатка">4 поворотні</param>
       </offer>
       <offer id="3170137662" available="true">
-        <price>2145</price>
+        <price>1990</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
         <picture>https://images.prom.ua/7959642659_keramicheskaya-gazovaya-gorelka-obogrevatel.jpg</picture>
@@ -672,7 +672,7 @@
         <param name="Ширина">33 см</param>
       </offer>
       <offer id="3216588103" available="true">
-        <price>8970</price>
+        <price>8700</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7959652261_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
@@ -720,7 +720,7 @@
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
       <offer id="3214899720" available="true">
-        <price>13325</price>
+        <price>12890</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://drop-primaveo.com.ua/content/images/43/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-terasy-balkona-sadu-restoranu-chornyi-76287680379889_+585400a82d.png</picture>
@@ -754,7 +754,7 @@
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
       <offer id="3216192478" available="false">
-        <price>4589</price>
+        <price>4230</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
         <picture>https://images.prom.ua/7753494050_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
@@ -822,7 +822,7 @@
         <param name="Тип запалювання">п&apos;єзоелектричне</param>
       </offer>
       <offer id="3171881586" available="true">
-        <price>4680</price>
+        <price>4400</price>
         <currencyId>UAH</currencyId>
         <categoryId>4656228</categoryId>
         <picture>https://images.prom.ua/7735521469_ekonomichnyj-gazovyj-obogrevatel.jpg</picture>
@@ -866,7 +866,7 @@
         <param name="Тиск газу">0,3 бар</param>
       </offer>
       <offer id="3215009728" available="true">
-        <price>14755</price>
+        <price>13990</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://drop-primaveo.com.ua/content/images/42/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-sadu-terasy-restoranu-balkona-chornyi-38742606224045_+64a0eaddaf.png</picture>
@@ -934,7 +934,7 @@
         <param name="Особливості">Ручка для перенесення</param>
       </offer>
       <offer id="3214973258" available="true">
-        <price>11687</price>
+        <price>10800</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://drop-primaveo.com.ua/content/images/9/vulychnyi-hazovyi-obihrivach-gordon-5-125-kvt-z-efektom-polumia-ta-zakhysnoiu-reshitkoiu-polshcha-59180394060918_+76c01a4604.png</picture>
@@ -948,7 +948,7 @@
         <picture>https://drop-primaveo.com.ua/content/images/9/vulychnyi-hazovyi-obihrivach-gordon-5-125-kvt-z-efektom-polumia-ta-zakhysnoiu-reshitkoiu-polshcha-74432513920488_+8ab420a6a3.png</picture>
         <vendor>Gordon</vendor>
         <article>G1184</article>
-        <stock_quantity>29</stock_quantity>
+        <stock_quantity>28</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1184 5–12,5 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1184 5–12,5 кВт</name_ua>
         <description><![CDATA[System.Xml.XmlElement]]></description>
@@ -1086,7 +1086,7 @@
         <param name="Максимальне споживання газу">1,09 кг/год</param>
       </offer>
       <offer id="3217698745" available="true">
-        <price>18460</price>
+        <price>17490</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://drop-primaveo.com.ua/content/images/44/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-terasy-balkona-sadu-altanky-kafe-chornyi-36561223538408_+054232217d.png</picture>
@@ -1360,7 +1360,7 @@
         <param name="Робочий тиск газу">37 мбар</param>
       </offer>
       <offer id="3216543558" available="true">
-        <price>13455</price>
+        <price>12490</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
         <picture>https://images.prom.ua/7754369400_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
@@ -1375,7 +1375,7 @@
         <picture>https://images.prom.ua/7754369388_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1535</article>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1535 Черный 13 кВт 227 см</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1535 Чорний 13 кВт 227 см</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1535) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -1898,7 +1898,7 @@
         <param name="Максимальна витрата газу">1,09 кг/год.</param>
       </offer>
       <offer id="3195481212" available="true">
-        <price>7267</price>
+        <price>6690</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
         <picture>https://images.prom.ua/7710567033_dizelnaya-avtonomka-obogrevatel-tip.jpg</picture>
@@ -2373,7 +2373,7 @@
         <param name="Тип палива">дизель</param>
       </offer>
       <offer id="3195480618" available="true">
-        <price>6084</price>
+        <price>5750</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
         <picture>https://images.prom.ua/7959396326_avtonomka-dizelnaya-9.jpg</picture>
@@ -2426,7 +2426,7 @@
         <param name="Тип пристрою">переносний дизельний обігрівач</param>
       </offer>
       <offer id="3194646470" available="true">
-        <price>7410</price>
+        <price>6749</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
         <picture>https://images.prom.ua/7959385071_dizelnaya-avtonomka-povyshennoj.jpg</picture>
@@ -2634,15 +2634,19 @@
 <li>оригінальна упаковка.</li>
 </ul>
 <p><strong>KRAFT&DELE KD11712</strong> &mdash; потужний мобільний дизельний обігрівач із термостатом для швидкого нагрівання великих добре вентильованих робочих просторів.</p>]]></description_ua>
-        <param name="Бренд">Kraft&amp;Dele</param>
-        <param name="Модель">KD11712</param>
-        <param name="Тип палива">Дизель</param>
-        <param name="Теплова потужність">60 кВт</param>
-        <param name="Термостат">Так</param>
-        <param name="Напруга живлення">230 В</param>
+        <param name="Тип товару">Обігрівач</param>
+        <param name="Потужність, Вт">60</param>
+        <param name="Тип обігрівача">Дизельний</param>
+        <param name="Наявність таймера">Так</param>
+        <param name="Наявність терморегулятора">Так</param>
+        <param name="Тип встановлення">Підлоговий</param>
+        <param name="Розміри">1045 x 465 x 570 мм</param>
+        <param name="Вага">27кг</param>
+        <param name="Комплектація">РК-обігрівач KD11712 потужністю 60 кВт Оригінальна упаковка Інструкція польською мовою</param>
+        <param name="Тип">дизельний обігрівач</param>
       </offer>
       <offer id="3194636507" available="false">
-        <price>4940</price>
+        <price>4550</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
         <picture>https://images.prom.ua/7959355789_avtonomka-dizelnaya-vozdushnaya.jpg</picture>
@@ -2696,7 +2700,7 @@
         <param name="Тип пристрою">автономний дизельний повітряний обігрівач</param>
       </offer>
       <offer id="3194640401" available="false">
-        <price>6110</price>
+        <price>5590</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
         <picture>https://images.prom.ua/7959378833_avtonomnyj-otopitel-na.jpg</picture>
