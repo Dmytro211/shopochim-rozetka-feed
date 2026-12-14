@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 12:49">
+<yml_catalog date="2026-12-14 13:49">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -948,7 +948,7 @@
         <picture>https://drop-primaveo.com.ua/content/images/9/vulychnyi-hazovyi-obihrivach-gordon-5-125-kvt-z-efektom-polumia-ta-zakhysnoiu-reshitkoiu-polshcha-74432513920488_+8ab420a6a3.png</picture>
         <vendor>Gordon</vendor>
         <article>G1184</article>
-        <stock_quantity>28</stock_quantity>
+        <stock_quantity>27</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1184 5–12,5 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1184 5–12,5 кВт</name_ua>
         <description><![CDATA[System.Xml.XmlElement]]></description>
@@ -1101,7 +1101,7 @@
         <picture>https://drop-primaveo.com.ua/content/images/44/vulychnyi-hazovyi-obihrivach-gordon-13-kvt-z-efektom-polumya-ta-zakhysnym-ekranom-dlia-terasy-balkona-sadu-altanky-kafe-chornyi-75547520435528_+35ffe6a268.png</picture>
         <vendor>Gordon</vendor>
         <article>G1542</article>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1542 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1542 Чорний 13 кВт</name_ua>
         <description><![CDATA[System.Xml.XmlElement]]></description>
@@ -1134,7 +1134,7 @@
         <picture>https://images.prom.ua/7835061434_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11311</article>
-        <stock_quantity>25</stock_quantity>
+        <stock_quantity>23</stock_quantity>
         <name>Газовый инфракрасный обогреватель Kraft&amp;Dele KD11311 4,5 кВт</name>
         <name_ua>Газовий інфрачервоний обігрівач Kraft&amp;Dele KD11311 4,5 кВт</name_ua>
         <description><![CDATA[<div style="">
