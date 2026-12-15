@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 21:23">
+<yml_catalog date="2026-12-15 17:12">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -137,7 +137,7 @@
         <picture>https://images.prom.ua/7659846447_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
         <vendor>Black</vendor>
         <article>55064</article>
-        <stock_quantity>21</stock_quantity>
+        <stock_quantity>20</stock_quantity>
         <name>Газовая тепловая пушка BLACK 30 кВт со шлангом и редуктором</name>
         <name_ua>Газова теплова гармата BLACK 30 кВт зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. 55064) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -693,7 +693,7 @@
         <picture>https://images.prom.ua/7754450679_ulichnyj-infrakrasnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1537</article>
-        <stock_quantity>17</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1537 Черный 13 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1537 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1537) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -954,7 +954,7 @@
         <picture>https://drop-primaveo.com.ua/content/images/9/vulychnyi-hazovyi-obihrivach-gordon-5-125-kvt-z-efektom-polumia-ta-zakhysnoiu-reshitkoiu-polshcha-74432513920488_+8ab420a6a3.png</picture>
         <vendor>Gordon</vendor>
         <article>G1184</article>
-        <stock_quantity>27</stock_quantity>
+        <stock_quantity>26</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1184 5–12,5 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1184 5–12,5 кВт</name_ua>
         <description><![CDATA[System.Xml.XmlElement]]></description>
