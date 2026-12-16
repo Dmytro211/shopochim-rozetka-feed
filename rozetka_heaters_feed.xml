@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 18:25">
+<yml_catalog date="2026-12-16 18:57">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -759,7 +759,7 @@
         <param name="Тип живлення">газ пропан / бутан / суміші</param>
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
-      <offer id="3216192478" available="false">
+      <offer id="3216192478" available="true">
         <price>4230</price>
         <currencyId>UAH</currencyId>
         <categoryId>4676008</categoryId>
@@ -775,7 +775,7 @@
         <picture>https://images.prom.ua/7753494030_portativnyj-gazovo-elektricheskij-obogrevatel.jpg</picture>
         <vendor>Velaro</vendor>
         <article>VL-402</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>50</stock_quantity>
         <name>Газово-электрический обогреватель VELARO Prime VL-402 4200 Вт 2 в 1 со шлангом и редуктором</name>
         <name_ua>Газово-електричний обігрівач VELARO Prime VL-402 4200 Вт 2 в 1 зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. VL-402) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
