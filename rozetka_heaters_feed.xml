@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-18 11:45">
+<yml_catalog date="2026-12-18 15:20">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -954,7 +954,7 @@
         <picture>https://drop-primaveo.com.ua/content/images/9/vulychnyi-hazovyi-obihrivach-gordon-5-125-kvt-z-efektom-polumia-ta-zakhysnoiu-reshitkoiu-polshcha-74432513920488_+8ab420a6a3.png</picture>
         <vendor>Gordon</vendor>
         <article>G1184</article>
-        <stock_quantity>26</stock_quantity>
+        <stock_quantity>25</stock_quantity>
         <name>Уличный газовый обогреватель-пирамида Gordon G1184 5–12,5 кВт</name>
         <name_ua>Вуличний газовий обігрівач-піраміда Gordon G1184 5–12,5 кВт</name_ua>
         <description><![CDATA[System.Xml.XmlElement]]></description>
@@ -1365,7 +1365,7 @@
         <param name="Категорія газу">I3B/P</param>
         <param name="Робочий тиск газу">37 мбар</param>
       </offer>
-      <offer id="3216543558" available="true">
+      <offer id="3216543558" available="false">
         <price>12490</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -1381,7 +1381,7 @@
         <picture>https://images.prom.ua/7754369388_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1535</article>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1535 Черный 13 кВт 227 см</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1535 Чорний 13 кВт 227 см</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1535) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
