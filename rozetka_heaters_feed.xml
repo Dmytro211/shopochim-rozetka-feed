@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-21 16:28">
+<yml_catalog date="2026-12-21 17:06">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -218,7 +218,7 @@
         <param name="Тип живлення">газ пропан / бутан або їх суміші</param>
         <param name="Тип обігрівача">газовий / вуличний</param>
       </offer>
-      <offer id="3214986804" available="true">
+      <offer id="3214986804" available="false">
         <price>17700</price>
         <currencyId>UAH</currencyId>
         <categoryId>150741</categoryId>
@@ -234,7 +234,7 @@
         <picture>https://images.prom.ua/7751162494_professionalnyj-terrasnyj-gazovyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1544</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1544 Черный 13 кВт</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1544 Чорний 13 кВт</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1544) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
