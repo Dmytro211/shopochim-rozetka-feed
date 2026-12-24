@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 15:52">
+<yml_catalog date="2026-12-24 11:06">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -137,7 +137,7 @@
         <picture>https://images.prom.ua/7659846447_moschnyj-gazovyj-obogrevatel-dujka.jpg</picture>
         <vendor>Black</vendor>
         <article>55064</article>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <name>Газовая тепловая пушка BLACK 30 кВт со шлангом и редуктором</name>
         <name_ua>Газова теплова гармата BLACK 30 кВт зі шлангом і редуктором</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. 55064) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -175,7 +175,7 @@
         <picture>https://images.prom.ua/7754305561_ulichnyj-gazovyj-infrakrasnyj.jpg</picture>
         <vendor>Gordon</vendor>
         <article>G1534</article>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <name>Уличный газовый инфракрасный обогреватель Gordon G1534 Серебристый 13 кВт 227 см</name>
         <name_ua>Вуличний газовий інфрачервоний обігрівач Gordon G1534 Сріблястий 13 кВт 227 см</name_ua>
         <description><![CDATA[<div style="margin:12px 0;padding:10px 14px;background-color:#eef6ff;border-radius:4px;"><p style="margin:0;"><strong>Основные преимущества и особенности модели:</strong> Оригинальная продукция европейского качества (арт. G1534) с проверкой комплектации перед отправкой. Продуманная конструкция и надежные материалы обеспечивают длительный срок службы.</p></div>
@@ -1140,7 +1140,7 @@
         <picture>https://images.prom.ua/7835061434_gazovyj-infrakrasnyj-nagrevatel.jpg</picture>
         <vendor>Kraft&amp;Dele</vendor>
         <article>KD11311</article>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <name>Газовый инфракрасный обогреватель Kraft&amp;Dele KD11311 4,5 кВт</name>
         <name_ua>Газовий інфрачервоний обігрівач Kraft&amp;Dele KD11311 4,5 кВт</name_ua>
         <description><![CDATA[<div style="">
