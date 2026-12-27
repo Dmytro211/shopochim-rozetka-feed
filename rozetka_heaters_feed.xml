@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-27 18:13">
+<yml_catalog date="2026-12-27 18:40">
   <shop>
     <name>Щомаємо</name>
     <company>ФОП Чернишов Дмитро Олександрович</company>
@@ -1969,7 +1969,7 @@
         <param name="Тип палива">дизельне паливо</param>
       </offer>
       <offer id="3235511012" available="false">
-        <price>5398</price>
+        <price>5652</price>
         <currencyId>UAH</currencyId>
         <categoryId>4673971</categoryId>
         <picture>https://images.prom.ua/7794788592_avtonomnyj-dizelnyj-obogrevatel.jpg</picture>
